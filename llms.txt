@@ -8,14 +8,14 @@
 ## 1. 核心定位与采编原则 (Identity & Editorial Principles)
 - **小韭菜环球情报**：面向全球平台每日日更的财经与科技日报（覆盖全球宏观、Web3、前沿 AI）。
 - **独立中立原则**：**不被任何机构或项目方收买、拒绝软文与情绪煽动、只报道经核验的核心事实**。
-- **生态指挥中心**：同步提供经过实测的华人出海合规基建工具箱，并将开发者返佣让利给用户。
+- **生态指挥中心**：打造**面向华人的出海百宝箱与出海合规基建**，持续收录实测全球跨境金融与效率工具，并将开发者返佣让利给用户。
 
 ## 2. 三大动态板块 (Dynamic Modules)
 
 ### A. Core Ecosystem Matrix
-* **XJC Wallet (`https://vault.xiaojiucai.pro/`):** Non-custodial TON W5 smart wallet supporting Web, PWA, Telegram Mini App (`@clubxiaojiucaibot`), and Android APK (`arm64-v8a`), featuring local PBKDF2 encryption, Passkey biometrics, and cross-DApp SSO (`app_auth`). Docs: `https://vault.xiaojiucai.pro/llms-full.txt`.
-* **Club Pass NFT (`https://club.xiaojiucai.pro/`):** Official membership NFT minting and on-chain verification DApp on TON.
-* **Global Intel & Compliance Toolbox (`https://www.xiaojiucai.pro/`):** Daily global macro, Web3, and AI intelligence digest plus curated overseas financial tools.
+* **XJC Wallet (`https://vault.xiaojiucai.pro/`):** Non-custodial smart wallet supporting Web, PWA, Telegram Mini App (`@clubxiaojiucaibot`), and Android APK (`arm64-v8a`), featuring local encryption, Passkey biometrics, and cross-app SSO (`app_auth`). Docs: `https://vault.xiaojiucai.pro/llms-full.txt`.
+* **XIAOJIUCAI CLUB (`https://club.xiaojiucai.pro/`):** **XJC Ecosystem Pass (Lifetime Membership)**. Holding one card unlocks pro-level features and custom themes across all current and future xiaojiucai apps with zero recurring subscriptions.
+* **Global Intel & Overseas Toolbox (`https://www.xiaojiucai.pro/`):** Independent, fact-only daily global briefing plus a curated overseas infrastructure toolbox for global Chinese users.
 
 ### B. 限时福利 (合作任务 - 动态更新)
 * **获取机制:** 根据当前合作项目动态发布任务（如金融工具开户、Web3 交互等）。

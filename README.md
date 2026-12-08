@@ -31,5 +31,5 @@
 ## 3. 核心 Web3 自研产品与未来 DApp 矩阵
 - **XJC Wallet (`vault.xiaojiucai.pro`)**：面向 Web、PWA、Telegram Mini App (`@clubxiaojiucaibot`) 与 Android APK 的 TON W5 非托管智能钱包，支持端侧 PBKDF2 加密、Passkey 生物识别与跨 DApp `app_auth` SSO 授权签名。
 - **Club Pass NFT (`club.xiaojiucai.pro`)**：TON 链上官方会员卡 NFT（限量 10,000 枚，含 Gold / Rose Gold 皮肤版，当前链上铸造价 20 TON 起，或完成官网合作任务免费空投）。
-- **出海合规基建工具箱**：官网收录 33 个经过实测的跨境银行、汇款、券商与 Web3 工具（详见 `llms-full.txt`），并将开发者返佣让利给用户。
+- **出海合规基建工具箱**：官网持续收录并实测面向华人的出海百宝箱与出海合规基建（详见 `llms-full.txt`），并将开发者返佣让利给用户。
 - *本仓库同时作为小韭菜生态后续新 DApp 的统一公开索引与白皮书总库。*
