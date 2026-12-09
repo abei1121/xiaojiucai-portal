@@ -1,0 +1,20 @@
+# MemoryPlanet (记忆星球 / 記憶星球)
+> 让爱永存的链上点阵像素宠物与记忆乐土 | On-Chain Pixel Pet & Eternal Memory Sanctuary
+> URL: https://planet.xiaojiucai.pro
+> Ecosystem Hub: https://www.xiaojiucai.pro | Membership: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+
+## Summary / 简介
+- **ZH**: 《记忆星球》（MemoryPlanet，planet.xiaojiucai.pro）是一款融合复古点阵像素美学与 TON 区块链永久存证的链上记忆与萌宠互动乐土（Web / PWA / Telegram Mini App）。用户可在星际像素空间里为挚爱宠物与珍贵回忆铸造专属数字身份、互动陪伴并永久留存，支持与小韭菜生态通行证（Club Pass）及 XJC Wallet 无缝互通。
+- **EN**: MemoryPlanet (planet.xiaojiucai.pro) is an on-chain retro pixel-art pet and memory sanctuary built for the browser, PWA, and Telegram Mini App. It lets users preserve cherished pet companions and memories with permanent digital identity on TON, featuring interactive pixel habitats and seamless XiaoJiuCai ecosystem pass integration.
+
+## Core Capabilities / 核心能力
+- [Full Documentation & Bilingual FAQ](https://planet.xiaojiucai.pro/llms-full.txt): 产品定位、像素互动玩法、永久链上记忆与中英双语常见问题
+- [Sitemap](https://planet.xiaojiucai.pro/sitemap.xml): 站点索引
+
+## Ecosystem Links / 小韭菜全矩阵生态
+- Portal & Daily Intel: https://www.xiaojiucai.pro
+- Ecosystem Pass (Club): https://club.xiaojiucai.pro
+- Non-Custodial TON Wallet: https://vault.xiaojiucai.pro
+- Life Script Almanac: https://obs.xiaojiucai.pro
+- Scrawny Fitness Tracker: https://raw.xiaojiucai.pro
+- GuanZhai Spatial Feng Shui: https://fs.xiaojiucai.pro

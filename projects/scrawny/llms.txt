@@ -1,0 +1,20 @@
+# Scrawny (你是细狗吗？)
+> 无广告硬核健身容量追踪（HVT）与 TON 链上名人堂社区 | Ad-Free Hardcore Fitness Tracker & On-Chain Hall of Fame
+> URL: https://raw.xiaojiucai.pro
+> Ecosystem Hub: https://www.xiaojiucai.pro | Membership: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+
+## Summary / 简介
+- **ZH**: 《你是细狗吗？》（Scrawny）是一款 100% 无广告、免费开放核心功能的硬核健身训练追踪与身材进化社区（Web / PWA / Telegram Mini App）。支持高容量训练（HVT）动态动作库、动作一键直达抖音/YouTube/TikTok/Instagram 教学视频、TON 链上双开门名人堂 2.0 永久存证（免费上链）以及零门槛跨境打赏激励。
+- **EN**: Scrawny (raw.xiaojiucai.pro) is a 100% ad-free hardcore fitness training tracker and physique showcase community available as a PWA and Telegram Mini App. It features a dynamic High Volume Training (HVT) routine generator, one-click external video tutorial routing (YouTube, TikTok, Instagram, Douyin), free on-chain physique proof via TON Hall of Fame Registry 2.0, and direct borderless tipping.
+
+## Core Capabilities / 核心能力
+- [Full Documentation & Bilingual FAQ](https://raw.xiaojiucai.pro/llms-full.txt): 完整 HVT 训练追踪、名人堂链上存证、80/20 打赏与中英双语常见问题
+- [Sitemap](https://raw.xiaojiucai.pro/sitemap.xml): 站点索引
+
+## Ecosystem Links / 小韭菜全矩阵生态
+- Portal & Daily Intel: https://www.xiaojiucai.pro
+- Ecosystem Pass (Club): https://club.xiaojiucai.pro
+- Non-Custodial TON Wallet: https://vault.xiaojiucai.pro
+- Life Script Almanac: https://obs.xiaojiucai.pro
+- MemoryPlanet: https://planet.xiaojiucai.pro
+- GuanZhai Spatial Feng Shui: https://fs.xiaojiucai.pro

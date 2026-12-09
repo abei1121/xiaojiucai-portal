@@ -1,0 +1,20 @@
+# GuanZhai (观宅)
+> 现代环境学 × 峦头形气 × 玄空九宫飞星空间能量工作台 | Modern Environmental Psychology & Xuan Kong Flying Star Feng Shui Workbench
+> URL: https://fs.xiaojiucai.pro
+> Ecosystem Hub: https://www.xiaojiucai.pro | Membership: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+
+## Summary / 简介
+- **ZH**: 《观宅》（fs.xiaojiucai.pro）是一款融合现代环境心理学、传统峦头形气与玄空九宫飞星的数字化空间能量分析工作台。帮助居住者与空间设计师在浏览器内系统评估户型格局、采光动线、峦头外局与九宫飞星时空分布，以理性结构化视角优化居家与办公环境。
+- **EN**: GuanZhai (fs.xiaojiucai.pro) is a digital spatial-energy and floor-plan analysis workbench combining modern environmental psychology, classical landform (Luan Tou) assessment, and Xuan Kong Nine-Palace Flying Star Feng Shui. Built for homeowners and interior planners to evaluate residential and office layouts directly in the browser.
+
+## Core Capabilities / 核心能力
+- [Full Documentation & Bilingual FAQ](https://fs.xiaojiucai.pro/llms-full.txt): 完整功能定位、现代环境学与玄空九宫飞星结合方法及中英双语常见问题
+- [Sitemap](https://fs.xiaojiucai.pro/sitemap.xml): 站点索引
+
+## Ecosystem Links / 小韭菜全矩阵生态
+- Portal & Daily Intel: https://www.xiaojiucai.pro
+- Ecosystem Pass (Club): https://club.xiaojiucai.pro
+- Non-Custodial TON Wallet: https://vault.xiaojiucai.pro
+- Life Script Almanac: https://obs.xiaojiucai.pro
+- Scrawny Fitness Tracker: https://raw.xiaojiucai.pro
+- MemoryPlanet: https://planet.xiaojiucai.pro

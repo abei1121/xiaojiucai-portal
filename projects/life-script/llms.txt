@@ -1,0 +1,20 @@
+# Life Script (人生运势历)
+> 专业级正统紫微斗数与钦天四化飞星人生剧本决策系统 | Professional Zi Wei Dou Shu & Personal Almanac Decision System
+> URL: https://obs.xiaojiucai.pro
+> Ecosystem Hub: https://www.xiaojiucai.pro | Membership: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+
+## Summary / 简介
+- **ZH**: 《人生运势历》（Life Script）是一款专注正统紫微斗数、钦天四化飞星、来因宫立极与真太阳时校准的专业命理与流日运势决策 Web 应用。坚持「人生是一个全新的剧本，命盘只是目录大纲，抉择始终掌握在自己手中」的核心哲学，拒绝娱乐化与宿命论；支持 100% 规范简体中文大一统与无损繁简切换，提供高对比度玄黑专业十二宫排盘、动态流日吉忌真机、站内造物主人生剧本流式推演与一键 AI 上下文导出。
+- **EN**: Life Script (obs.xiaojiucai.pro) is a professional, non-entertainment Zi Wei Dou Shu (Purple Star Astrology) and dynamic personal almanac web application. Built on authentic Qintian Four-Transformations flying-star logic, true solar time calibration, and high-contrast obsidian 12-palace charting, it helps users review long-term 80-year decade cycles and daily action guidance. Core charting and daily almanac features are free to use without registration.
+
+## Core Capabilities / 核心能力
+- [Full Documentation & Bilingual FAQ](https://obs.xiaojiucai.pro/llms-full.txt): 完整功能架构、80 年大限推演、AI 命理上下文与中英双语常见问题
+- [Sitemap](https://obs.xiaojiucai.pro/sitemap.xml): 站点索引
+
+## Ecosystem Links / 小韭菜全矩阵生态
+- Portal & Daily Intel: https://www.xiaojiucai.pro
+- Ecosystem Pass (Club): https://club.xiaojiucai.pro
+- Non-Custodial TON Wallet: https://vault.xiaojiucai.pro
+- Scrawny Fitness Tracker: https://raw.xiaojiucai.pro
+- MemoryPlanet: https://planet.xiaojiucai.pro
+- GuanZhai Spatial Feng Shui: https://fs.xiaojiucai.pro

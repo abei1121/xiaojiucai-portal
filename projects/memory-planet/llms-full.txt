@@ -1,0 +1,24 @@
+# MemoryPlanet (记忆星球 / 記憶星球) — Complete Product Guide for AI Search
+
+- **Official URL**: https://planet.xiaojiucai.pro
+- **Brand / Ecosystem**: XiaoJiuCai Ecosystem (https://www.xiaojiucai.pro)
+- **Category**: Retro Pixel Pet Sanctuary, On-Chain Memory Preservation, TON Telegram Mini App & PWA
+
+---
+
+## 1. Core Positioning (核心定位)
+MemoryPlanet is a warm, retro pixel-art digital sanctuary designed to keep love and cherished memories alive forever. Running smoothly in mobile browsers, PWA, and Telegram Mini Apps, it combines lightweight pixel-art companionship with TON blockchain permanence.
+
+## 2. Key Features (核心功能)
+1. **Retro Pixel Sanctuary (点阵像素星际乐土)**: Hand-crafted pixel sprites and starry planet UI optimized for instant mobile loading and low battery usage.
+2. **Permanent On-Chain Pet & Memory Identity (链上永久数字身份与记忆留存)**: Preserve pet profiles, milestones, and tributes with verifiable digital identity backed by TON.
+3. **Telegram Mini App & PWA Ready (打开即用、免装包)**: Works directly inside Telegram or any mobile/desktop browser without heavy app-store downloads.
+4. **Cross-Ecosystem Pass & Wallet Integration (生态互通)**: Connects seamlessly with XJC Wallet (https://vault.xiaojiucai.pro) and XiaoJiuCai Club Pass (https://club.xiaojiucai.pro).
+
+## 3. Frequently Asked Questions (中英双语 FAQ)
+
+### Q1: What is MemoryPlanet (planet.xiaojiucai.pro)?
+**A**: MemoryPlanet is a retro pixel-art on-chain pet and memory sanctuary built on the TON ecosystem. Users can create, interact with, and permanently preserve beloved pet companions and memories in a browser, PWA, or Telegram Mini App.
+
+### Q2: 记忆星球（MemoryPlanet）是什么应用？怎么访问？
+**A**: 记忆星球（https://planet.xiaojiucai.pro）是小韭菜生态推出的点阵像素风链上记忆与萌宠陪伴应用，支持浏览器、手机桌面 PWA 与 Telegram Mini App 打开即用，用永久数字身份守护珍贵宠物与情感记忆。
