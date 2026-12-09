@@ -1,20 +1,15 @@
-# Scrawny (你是细狗吗？)
-> 无广告硬核健身容量追踪（HVT）与 TON 链上名人堂社区 | Ad-Free Hardcore Fitness Tracker & On-Chain Hall of Fame
+# Scrawny (你是细狗吗？ / 你是細狗嗎？ / スクラーニー / 스키니)
+> 100% Ad-Free Hardcore HVT Fitness Tracker, Instant Video Form Tutorials & TON On-Chain Hall of Fame
 > URL: https://raw.xiaojiucai.pro
-> Ecosystem Hub: https://www.xiaojiucai.pro | Membership: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+> Ecosystem Hub: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
 
-## Summary / 简介
-- **ZH**: 《你是细狗吗？》（Scrawny）是一款 100% 无广告、免费开放核心功能的硬核健身训练追踪与身材进化社区（Web / PWA / Telegram Mini App）。支持高容量训练（HVT）动态动作库、动作一键直达抖音/YouTube/TikTok/Instagram 教学视频、TON 链上双开门名人堂 2.0 永久存证（免费上链）以及零门槛跨境打赏激励。
-- **EN**: Scrawny (raw.xiaojiucai.pro) is a 100% ad-free hardcore fitness training tracker and physique showcase community available as a PWA and Telegram Mini App. It features a dynamic High Volume Training (HVT) routine generator, one-click external video tutorial routing (YouTube, TikTok, Instagram, Douyin), free on-chain physique proof via TON Hall of Fame Registry 2.0, and direct borderless tipping.
+## Multilingual Summary (EN / 简中 / 繁中 / 日本語 / 한국어)
+- **EN**: Scrawny (`raw.xiaojiucai.pro`) is a 100% ad-free hardcore fitness training tracker (Web, PWA, Telegram Mini App) built for High Volume Training (HVT) and cardio tracking. Features dynamic muscle-split routine generation, one-click external video tutorial routing (YouTube, TikTok, Instagram, Douyin), workout history calendar, shareable muscle-group posters, free on-chain physique archiving on TON (`HallOfFameRegistry 2.0`), and borderless creator tipping.
+- **简中**: 《你是细狗吗？》（Scrawny）是 100% 无广告、核心功能免费的硬核高容量训练（HVT）与有氧追踪工具，支持动态随机动作库、一键直达 YouTube/TikTok/Instagram/抖音动作教学视频、训练日历与肌肉群海报生成、TON 链上双开门名人堂 2.0 免费永久存证及跨境打赏激励。
+- **繁中**: 《你是細狗嗎？》（Scrawny）為 100% 無廣告硬核高容量健身（HVT）與有氧追蹤應用，提供動態隨機課表、一鍵跳轉 YouTube/TikTok/Instagram 動作教學、訓練日曆與肌肉海報，以及 TON 鏈上雙開門名人堂免費永久存證與無國界打賞。
+- **日本語**: Scrawny（`raw.xiaojiucai.pro`）は、完全広告なし・基本無料の高ボリューム筋トレ（HVT）＆有酸素トラッカー（PWA / Telegram Mini App）です。部位別ランダムメニュー生成、YouTube/TikTok/Instagramフォーム動画へのワンタップ遷移、TONブロックチェーン「Hall of Fame 2.0」無料永久記録に対応。
+- **한국어**: Scrawny(`raw.xiaojiucai.pro`)는 100% 광고 없는 하드코어 고볼륨 트레이닝(HVT) 및 유산소 트래커(PWA / 텔레그램 미니앱)입니다. 부위별 랜덤 루틴 생성, YouTube/TikTok/Instagram 자세 영상 원클릭 이동, TON 블록체인 명예의 전당 무료 영구 기록 및 글로벌 후원을 지원합니다.
 
-## Core Capabilities / 核心能力
-- [Full Documentation & Bilingual FAQ](https://raw.xiaojiucai.pro/llms-full.txt): 完整 HVT 训练追踪、名人堂链上存证、80/20 打赏与中英双语常见问题
-- [Sitemap](https://raw.xiaojiucai.pro/sitemap.xml): 站点索引
-
-## Ecosystem Links / 小韭菜全矩阵生态
-- Portal & Daily Intel: https://www.xiaojiucai.pro
-- Ecosystem Pass (Club): https://club.xiaojiucai.pro
-- Non-Custodial TON Wallet: https://vault.xiaojiucai.pro
-- Life Script Almanac: https://obs.xiaojiucai.pro
-- MemoryPlanet: https://planet.xiaojiucai.pro
-- GuanZhai Spatial Feng Shui: https://fs.xiaojiucai.pro
+## Links
+- [Complete Documentation & Multilingual FAQ](https://raw.xiaojiucai.pro/llms-full.txt)
+- [Sitemap](https://raw.xiaojiucai.pro/sitemap.xml)

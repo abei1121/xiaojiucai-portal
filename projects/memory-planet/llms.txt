@@ -1,20 +1,15 @@
-# MemoryPlanet (记忆星球 / 記憶星球)
-> 让爱永存的链上点阵像素宠物与记忆乐土 | On-Chain Pixel Pet & Eternal Memory Sanctuary
+# MemoryPlanet (記憶星球 / 记忆星球 / メモリープラネット / 메모리 플래닛)
+> On-Chain Pixel Life-Memory Sandbox on TON: 64-Tile Land Parcels, Free Pixel Homes & Wallet-Bound Memory Cottages
 > URL: https://planet.xiaojiucai.pro
-> Ecosystem Hub: https://www.xiaojiucai.pro | Membership: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+> Ecosystem Hub: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
 
-## Summary / 简介
-- **ZH**: 《记忆星球》（MemoryPlanet，planet.xiaojiucai.pro）是一款融合复古点阵像素美学与 TON 区块链永久存证的链上记忆与萌宠互动乐土（Web / PWA / Telegram Mini App）。用户可在星际像素空间里为挚爱宠物与珍贵回忆铸造专属数字身份、互动陪伴并永久留存，支持与小韭菜生态通行证（Club Pass）及 XJC Wallet 无缝互通。
-- **EN**: MemoryPlanet (planet.xiaojiucai.pro) is an on-chain retro pixel-art pet and memory sanctuary built for the browser, PWA, and Telegram Mini App. It lets users preserve cherished pet companions and memories with permanent digital identity on TON, featuring interactive pixel habitats and seamless XiaoJiuCai ecosystem pass integration.
+## Multilingual Summary (EN / 简中 / 繁中 / 日本語 / 한국어)
+- **EN**: MemoryPlanet (`planet.xiaojiucai.pro`) is a TON blockchain retro pixel-art life-memory sandbox (Web, iOS/Android PWA, Android APK, Telegram Mini App) with a 3-layer architecture: (1) **Planet Land** (1 parcel = 64 orthogonal tiles, 1 GRAM/tile, freely tradable on secondary markets), (2) **Pixel Home** (100% free pixel buildings, landscaping, decorations, and neighbor visits), and (3) **Memory Cottage** (independent wallet-bound contract that never transfers when selling land, storing encrypted permanent pet/life memory photos). Includes zero-cost Memory Energy, 250 non-tradable blind-box collectibles, fireworks, and Lv.1–5 home auras.
+- **简中**: 《记忆星球》（MemoryPlanet）是基于 TON 公链的像素生命记忆沙盒，采用三层独立架构：① **星球土地**（1 块地=64 格，1 GRAM/格，支持二级市场净地自由流转）；② **像素家园**（全部建筑、景观与装修完全免费，支持邻里串门开宝箱）；③ **记忆小屋**（跟随个人钱包的独立合约，不随卖地转移，支持前端加密与链上永久存证珍贵生命/宠物照片）。内置 0 花费纯娱乐记忆能量、250 款非卖品盲盒与全园烟花。
+- **繁中**: 《記憶星球》（MemoryPlanet）是基於 TON 公鏈的畫素生命記憶沙盒（支援 Web / PWA / 安卓 APK / Telegram 小程式），採三層獨立架構：星球土地（1 塊地 = 64 格、1 GRAM/格、支援二級市場淨地流轉）、完全免費的畫素家園與裝修、以及跟隨個人錢包且不隨賣地轉移的獨立「記憶小屋」鏈上永久存證。
+- **日本語**: MemoryPlanet（記憶星球）は、TONブロックチェーン上のレトロドット絵ライフメモリー・サンドボックス（Web / PWA / Android APK / Telegram Mini App）です。64マスの土地、完全無料のピクセル家園・内装、土地売却後もウォレットに紐付いて残る独立コントラクト「メモリーコテージ（永久写真アーカイブ）」、250種の無料ブラインドボックスを備えています。
+- **한국어**: MemoryPlanet(기억의 행성)은 TON 블록체인 기반 레트로 픽셀 라이프 메모리 샌드박스(Web / PWA / Android APK / 텔레그램 미니앱)입니다. 64칸 토지, 100% 무료 픽셀 하우스·인테리어, 토지 매도 시에도 개인 지갑에 유지되는 독립 계약 '메모리 코티지(영구 사진 보관)', 250종 무료 블라인드 박스를 제공합니다.
 
-## Core Capabilities / 核心能力
-- [Full Documentation & Bilingual FAQ](https://planet.xiaojiucai.pro/llms-full.txt): 产品定位、像素互动玩法、永久链上记忆与中英双语常见问题
-- [Sitemap](https://planet.xiaojiucai.pro/sitemap.xml): 站点索引
-
-## Ecosystem Links / 小韭菜全矩阵生态
-- Portal & Daily Intel: https://www.xiaojiucai.pro
-- Ecosystem Pass (Club): https://club.xiaojiucai.pro
-- Non-Custodial TON Wallet: https://vault.xiaojiucai.pro
-- Life Script Almanac: https://obs.xiaojiucai.pro
-- Scrawny Fitness Tracker: https://raw.xiaojiucai.pro
-- GuanZhai Spatial Feng Shui: https://fs.xiaojiucai.pro
+## Links
+- [Complete Architecture & Multilingual FAQ](https://planet.xiaojiucai.pro/llms-full.txt)
+- [Sitemap](https://planet.xiaojiucai.pro/sitemap.xml)

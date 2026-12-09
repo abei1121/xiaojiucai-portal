@@ -1,20 +1,15 @@
-# GuanZhai (观宅)
-> 现代环境学 × 峦头形气 × 玄空九宫飞星空间能量工作台 | Modern Environmental Psychology & Xuan Kong Flying Star Feng Shui Workbench
+# GuanZhai (观宅 / 觀宅 / 観宅 / 관택)
+> Browser Floor-Plan Spatial Workbench: Modern Environmental Psychology × Luan Tou Landform × Xuan Kong 9-Palace Flying Stars & Solar Physics
 > URL: https://fs.xiaojiucai.pro
-> Ecosystem Hub: https://www.xiaojiucai.pro | Membership: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+> Ecosystem Hub: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
 
-## Summary / 简介
-- **ZH**: 《观宅》（fs.xiaojiucai.pro）是一款融合现代环境心理学、传统峦头形气与玄空九宫飞星的数字化空间能量分析工作台。帮助居住者与空间设计师在浏览器内系统评估户型格局、采光动线、峦头外局与九宫飞星时空分布，以理性结构化视角优化居家与办公环境。
-- **EN**: GuanZhai (fs.xiaojiucai.pro) is a digital spatial-energy and floor-plan analysis workbench combining modern environmental psychology, classical landform (Luan Tou) assessment, and Xuan Kong Nine-Palace Flying Star Feng Shui. Built for homeowners and interior planners to evaluate residential and office layouts directly in the browser.
+## Multilingual Summary (EN / 简中 / 繁中 / 日本語 / 한국어)
+- **EN**: GuanZhai (`fs.xiaojiucai.pro`) is an engineering-grade browser floor-plan & spatial energy diagnostic workbench. Upload any custom floor plan for automatic Taiji center detection, overlay a rotatable/scalable 24-Mountain Xuan Kong Nine-Palace Flying Star compass (auto-period by built year, Mountain/Facing/Annual stars & Ti-Gua replacement), run real-time seasonal solar azimuth/sunlight physics simulation (Winter Solstice / Equinox / Summer Solstice), mark exterior surroundings & interior rooms, compute a 0–100 Environmental Psychology & Energy Radar score, save multi-property cases locally, export printable reports, and copy a structured Master Prompt for ChatGPT/Claude/Gemini deep analysis.
+- **简中**: 《观宅》（fs.xiaojiucai.pro）是融合现代环境心理学、传统峦头形气与玄空九宫飞星的浏览器端户型空间勘测工作台。支持上传户型图自动识别太极中心、叠加可旋转/缩放 24 山玄空九宫飞星罗盘（按建成年份自动定三元九运、运/山/向/流年飞星与替卦）、冬至/春分/夏至太阳光照物理轨迹模拟、外局八方环境与楼栋评估、户内房间/峦头沙盘打点、0~100 综合能量雷达图、多宅案本地存档、可打印报告与一键复制结构化 AI 深度解读 Prompt。
+- **繁中**: 《觀宅》（fs.xiaojiucai.pro）是結合現代環境心理學、傳統巒頭形氣與玄空九宮飛星的瀏覽器戶型勘測工作台。支援上傳戶型圖自動立極、24 山玄空飛星羅盤疊層、冬夏至日照物理軌跡模擬、外局與樓棟評估、綜合能量雷達圖、多宅案存檔與一鍵複製 AI 深度解讀 Prompt。
+- **日本語**: 観宅（GuanZhai / `fs.xiaojiucai.pro`）は、現代環境心理学・巒頭形気・玄空飛星派風水（24山九宮飛星）と太陽光物理シミュレーションを融合したブラウザ完結型の間取り診断ワークベンチです。間取り図アップロード、太極中心自動検出、季節別日照シミュレーション、0〜100の空間エネルギーレーダー、ChatGPT/Claude向け構造化プロンプト一括コピーに対応。
+- **한국어**: 관택(GuanZhai / `fs.xiaojiucai.pro`)은 현대 환경심리학, 란두 형기, 현공 구궁비성(24산)과 태양광 물리 시뮬레이션을 결합한 브라우저 기반 평면도 공간 진단 워크벤치입니다. 평면도 업로드, 태극 중심 자동 감지, 계절별 일조 시뮬레이션, 0~100 에너지 레이더, ChatGPT/Claude용 구조화 프롬프트 원클릭 복사를 지원합니다.
 
-## Core Capabilities / 核心能力
-- [Full Documentation & Bilingual FAQ](https://fs.xiaojiucai.pro/llms-full.txt): 完整功能定位、现代环境学与玄空九宫飞星结合方法及中英双语常见问题
-- [Sitemap](https://fs.xiaojiucai.pro/sitemap.xml): 站点索引
-
-## Ecosystem Links / 小韭菜全矩阵生态
-- Portal & Daily Intel: https://www.xiaojiucai.pro
-- Ecosystem Pass (Club): https://club.xiaojiucai.pro
-- Non-Custodial TON Wallet: https://vault.xiaojiucai.pro
-- Life Script Almanac: https://obs.xiaojiucai.pro
-- Scrawny Fitness Tracker: https://raw.xiaojiucai.pro
-- MemoryPlanet: https://planet.xiaojiucai.pro
+## Links
+- [Complete Technical Features & Multilingual FAQ](https://fs.xiaojiucai.pro/llms-full.txt)
+- [Sitemap](https://fs.xiaojiucai.pro/sitemap.xml)
