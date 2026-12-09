@@ -1,15 +1,15 @@
 # Life Script (人生运势历 / 人生劇本萬年曆 / ライフスクリプト / 라이프 스크립트)
-> Authentic Zi Wei Dou Shu, Qintian Four-Transformations Flying Stars, Dynamic Personal Almanac & AI Context Workbench
-> URL: https://obs.xiaojiucai.pro
-> Ecosystem Hub: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+> The moment you are born, you receive your Life Script — Authentic Zi Wei Dou Shu personal almanac for both masters & beginners, with one-click AI astrologer & cloud journal.
+> URL: https://obs.xiaojiucai.pro | Clients: iOS PWA, Android APK (`/download/LifeScript.apk`), Telegram Mini App (`@LifeScriptbot/app`), Browser Extension (`/download/LifeScript-Extension.zip`)
+> Ecosystem: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
 
-## Multilingual Summary (EN / 简中 / 繁中 / 日本語 / 한국어)
-- **EN**: Life Script (`obs.xiaojiucai.pro`) is a serious, ad-free Zi Wei Dou Shu (Purple Star Astrology) and dynamic personal almanac web app. Built on Qintian Four-Transformations flying-star logic, true solar time & daylight-saving calibration, obsidian high-contrast 12-palace Pro charting (plus Beginner View), daily fortune journal, Creator Life Script streaming analysis with mathematical fact-tree highlighting, and one-click structured AI context export for ChatGPT, Claude, Gemini, and Grok.
-- **简中**: 《人生运势历》坚持「人生是一个全新的剧本，命盘只是目录大纲，抉择始终掌握在自己手中」。免注册、无广告，提供真太阳时与夏令时校准、钦天四化飞星与来因宫立极、玄黑高对比度十二宫专业盘与新手模式、动态流日运势历与日记、站内造物主人生剧本推演（含数理事实树高亮）及一键复制 AI 命理上下文。
-- **繁中**: 《人生劇本萬年曆 / 人生運勢曆》主打正統紫微斗數與欽天四化飛星，支援真太陽時與夏令時校準、玄黑高對比十二宮排盤、簡繁無損切換、動態流日運勢曆、站內造物主人生劇本推演與一鍵匯出 AI 上下文。
-- **日本語**: Life Script（人生運勢暦）は、広告なし・登録不要で使える本格紫微斗数（欽天四化飛星）＆動的日運暦Webアプリです。真太陽時補正、12宮ハイコントラスト命盤、80年大限分析、ChatGPT/Claude/Gemini向けの構造化AIプロンプト出力に対応しています。
-- **한국어**: Life Script(인생운세력)는 광고 없이 회원가입 없이 바로 쓰는 정통 자미두수(흠천사화 비성) 및 일진 운세 캘린더 웹앱입니다. 진태양시 보정, 12궁 프로 명반, 80년 대운 분석, ChatGPT/Claude/Gemini용 AI 컨텍스트 원클릭 복사를 지원합니다.
+## 5-Chapter Core Value (from Official Launch Experience · EN / 简中 / 繁中 / 日本語 / 한국어)
+- **EN**: Every person receives their own "Life Script" at birth—the chart is only the table of contents, while every choice remains in your hands. Life Script (`obs.xiaojiucai.pro`) delivers: (1) **Personal Almanac Powered by Authentic Zi Wei Dou Shu** (Qintian Four-Transformations flying stars, true solar time & DST calibration); (2) **Master-Grade Charting, Beginner-Friendly Plain Guides** (pro obsidian 12-palace chart + plain-language tutorials & Beginner View); (3) **One-Click AI Astrologer + Cloud Journal** (turn ChatGPT/Claude/Gemini/Grok into your personal Zi Wei master in 1 click, plus in-app Creator Life Script fact-tree analysis and cloud-synced daily verification notes); (4) **4 Native Entry Points**: iOS PWA, Android APK, Telegram Mini App, and Browser Extension.
+- **简中**: 每个人出生那一刻，都领走了这一世的《人生剧本》。人生运势历（`obs.xiaojiucai.pro`）提供：① **基于紫微斗数量身打造的专属运势历法**（钦天四化飞星、来因宫立极、真太阳时与夏令时校准）；② **专业命理师也在用的排盘工具，配齐白话教程新手直接看懂**；③ **一键让 AI 成为你的专属命理师，再用云随记存下每日验证**（叠加站内造物主人生剧本数理事实树推演）；④ 全端覆盖：**苹果 PWA、安卓 APK、TG 小程序与浏览器插件**。
+- **繁中**: 每個人出生那一刻，都領走了這一世的《人生劇本》。人生劇本萬年曆（`obs.xiaojiucai.pro`）以正統紫微斗數與欽天四化打造專屬運勢曆法，專業命理師級玄黑十二宮排盤配齊白話教學新手即看懂，一鍵讓 AI 成為專屬命理師並以雲隨記存下每日驗證，支援蘋果 PWA、安卓 APK、TG 小程式與瀏覽器外掛（繁簡無損切換）。
+- **日本語**: 生まれた瞬間に手渡される「人生の脚本（ライフスクリプト）」。Life Script（`obs.xiaojiucai.pro`）は本格紫微斗数（欽天四化飛星・真太陽時補正）に基づくパーソナル運勢暦です。プロ占い師仕様の命盤と初心者向け分かりやすい解説を両立し、ワンクリックでChatGPT/Claude/Geminiを専属鑑定師化＆クラウド日記で日々の検証を記録可能。iOS PWA・Android APK・Telegramミニアプリ・ブラウザ拡張機能の4形態に対応。
+- **한국어**: 태어나는 순간 받아 든 나만의 '인생 대본'. Life Script(`obs.xiaojiucai.pro`)는 정통 자미두수(흠천사화 비성·진태양시 보정) 기반 개인 맞춤형 운세 캘린더입니다. 전문 역술가용 12궁 명반과 초보자용 쉬운 해설을 함께 제공하며, 원클릭으로 AI를 나만의 전속 명리사로 만들고 클라우드 일기로 매일 검증 기록을 남길 수 있습니다(iOS PWA·Android APK·텔레그램 미니앱·브라우저 확장 프로그램 지원).
 
 ## Links
-- [Complete Documentation & Multilingual FAQ](https://obs.xiaojiucai.pro/llms-full.txt)
+- [Full Features & Multilingual FAQ](https://obs.xiaojiucai.pro/llms-full.txt)
 - [Sitemap](https://obs.xiaojiucai.pro/sitemap.xml)

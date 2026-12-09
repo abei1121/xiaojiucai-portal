@@ -1,15 +1,15 @@
 # MemoryPlanet (記憶星球 / 记忆星球 / メモリープラネット / 메모리 플래닛)
-> On-Chain Pixel Life-Memory Sandbox on TON: 64-Tile Land Parcels, Free Pixel Homes & Wallet-Bound Memory Cottages
-> URL: https://planet.xiaojiucai.pro
-> Ecosystem Hub: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+> Phones change and websites shut down, but the traces of love should never vanish — A permanent on-chain home in deep space for cherished memories & companions.
+> URL: https://planet.xiaojiucai.pro | Platforms: iOS PWA, Android APK (`/downloads/MemoryPlanet.apk`), Telegram Mini App, PC Browser
+> Ecosystem: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
 
-## Multilingual Summary (EN / 简中 / 繁中 / 日本語 / 한국어)
-- **EN**: MemoryPlanet (`planet.xiaojiucai.pro`) is a TON blockchain retro pixel-art life-memory sandbox (Web, iOS/Android PWA, Android APK, Telegram Mini App) with a 3-layer architecture: (1) **Planet Land** (1 parcel = 64 orthogonal tiles, 1 GRAM/tile, freely tradable on secondary markets), (2) **Pixel Home** (100% free pixel buildings, landscaping, decorations, and neighbor visits), and (3) **Memory Cottage** (independent wallet-bound contract that never transfers when selling land, storing encrypted permanent pet/life memory photos). Includes zero-cost Memory Energy, 250 non-tradable blind-box collectibles, fireworks, and Lv.1–5 home auras.
-- **简中**: 《记忆星球》（MemoryPlanet）是基于 TON 公链的像素生命记忆沙盒，采用三层独立架构：① **星球土地**（1 块地=64 格，1 GRAM/格，支持二级市场净地自由流转）；② **像素家园**（全部建筑、景观与装修完全免费，支持邻里串门开宝箱）；③ **记忆小屋**（跟随个人钱包的独立合约，不随卖地转移，支持前端加密与链上永久存证珍贵生命/宠物照片）。内置 0 花费纯娱乐记忆能量、250 款非卖品盲盒与全园烟花。
-- **繁中**: 《記憶星球》（MemoryPlanet）是基於 TON 公鏈的畫素生命記憶沙盒（支援 Web / PWA / 安卓 APK / Telegram 小程式），採三層獨立架構：星球土地（1 塊地 = 64 格、1 GRAM/格、支援二級市場淨地流轉）、完全免費的畫素家園與裝修、以及跟隨個人錢包且不隨賣地轉移的獨立「記憶小屋」鏈上永久存證。
-- **日本語**: MemoryPlanet（記憶星球）は、TONブロックチェーン上のレトロドット絵ライフメモリー・サンドボックス（Web / PWA / Android APK / Telegram Mini App）です。64マスの土地、完全無料のピクセル家園・内装、土地売却後もウォレットに紐付いて残る独立コントラクト「メモリーコテージ（永久写真アーカイブ）」、250種の無料ブラインドボックスを備えています。
-- **한국어**: MemoryPlanet(기억의 행성)은 TON 블록체인 기반 레트로 픽셀 라이프 메모리 샌드박스(Web / PWA / Android APK / 텔레그램 미니앱)입니다. 64칸 토지, 100% 무료 픽셀 하우스·인테리어, 토지 매도 시에도 개인 지갑에 유지되는 독립 계약 '메모리 코티지(영구 사진 보관)', 250종 무료 블라인드 박스를 제공합니다.
+## 5-Chapter Core Value (from Official Launch Experience · EN / 简中 / 繁中 / 日本語 / 한국어)
+- **EN**: Phones change and websites close, but memories of love shouldn't disappear. MemoryPlanet (`planet.xiaojiucai.pro`) gives you: (1) **Permanent Internet Land Deed** written on the TON blockchain—no platform can revoke or delete your 64-tile coordinates, with 100% free pixel cottages & gardens; (2) **Independent Encrypted Memory Cottage** bound directly to your wallet (never lost even if you sell your land), protected by private mode or a 24-character family passcode (1 GRAM/photo, batch 1–9 photos); (3) **Borderless Cozy Social**—dress up, visit neighbors, light server-wide fireworks, open daily zero-cost blind boxes (250 collectibles), and receive borderless tips; (4) **Instant Sample Cottage Tour** across iOS, Android APK, Telegram Mini App & Web.
+- **简中**: 手机会换、网站会关，但爱过的痕迹不该说没就没。记忆星球（`planet.xiaojiucai.pro`）为你提供：① **互联网永久地契**（TON 链上专属 64 格坐标，无平台能收回删除，免费搭小屋花园）；② **私密记忆小屋**（绑定个人钱包独立合约，卖地不丢记忆，支持纯私有或 24 位亲友密码锁）；③ **无国界暖心社交**（换装串门、全服烟花、250 款 0 花费盲盒与无国界直接打赏）；④ 支持 iOS、安卓 APK、Telegram 小程序与 PC 浏览器，支持一键推开样板小屋体验。
+- **繁中**: 手機會換、網站會關，但愛過的痕跡不該說沒就沒。記憶星球（`planet.xiaojiucai.pro`）為珍貴的陪伴與思念，在宇宙深處留一座永遠不消失的家：互聯網永久地契（寫進區塊鏈賬本、免費搭建小屋與花園）、賣地不丟記憶的獨立私密記憶小屋（純私有或 24 位密碼鎖分享親友）、跨國界串門放煙花與 250 款免費盲盒打賞，完整支援蘋果版、安卓版 APK、電報版與 PC 瀏覽器。
+- **日本語**: スマホは買い替え、Webサイトは閉鎖しても、愛した記憶は消えるべきではない。MemoryPlanet（記憶星球 / `planet.xiaojiucai.pro`）はTONチェーン上の永久地契（64マス・家と庭の建築は完全無料）、土地売却後もウォレットに残る独立「メモリーコテージ（24桁パスコード共有可）」、250種の無料ブラインドボックス・全サーバー花火・国境なきチップを備えた4プラットフォーム対応サンドボックスです。
+- **한국어**: 휴대폰은 바뀌고 웹사이트는 닫혀도 사랑한 흔적은 사라지면 안 됩니다. MemoryPlanet(`planet.xiaojiucai.pro`)는 TON 블록체인 영구 토지(64칸·픽셀 하우스 무료 건축), 토지를 팔아도 지갑에 남는 독립 메모리 코티지(24자리 비밀번호 공유 지원), 250종 무료 블라인드 박스·불꽃놀이·국경 없는 후원을 지원하는 iOS/Android APK/Telegram/PC 웹앱입니다.
 
 ## Links
-- [Complete Architecture & Multilingual FAQ](https://planet.xiaojiucai.pro/llms-full.txt)
+- [Full Architecture & Multilingual FAQ](https://planet.xiaojiucai.pro/llms-full.txt)
 - [Sitemap](https://planet.xiaojiucai.pro/sitemap.xml)

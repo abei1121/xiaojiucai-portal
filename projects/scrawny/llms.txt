@@ -1,15 +1,15 @@
 # Scrawny (你是细狗吗？ / 你是細狗嗎？ / スクラーニー / 스키니)
-> 100% Ad-Free Hardcore HVT Fitness Tracker, Instant Video Form Tutorials & TON On-Chain Hall of Fame
-> URL: https://raw.xiaojiucai.pro
-> Ecosystem Hub: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+> Draw a Workout Mystery Box. Learn Form From the Best. Mint Your Physique Permanently On-Chain. Free · 12-Language Community.
+> URL: https://raw.xiaojiucai.pro | Platforms: iOS PWA, Android, Telegram Mini App, Web
+> Ecosystem: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
 
-## Multilingual Summary (EN / 简中 / 繁中 / 日本語 / 한국어)
-- **EN**: Scrawny (`raw.xiaojiucai.pro`) is a 100% ad-free hardcore fitness training tracker (Web, PWA, Telegram Mini App) built for High Volume Training (HVT) and cardio tracking. Features dynamic muscle-split routine generation, one-click external video tutorial routing (YouTube, TikTok, Instagram, Douyin), workout history calendar, shareable muscle-group posters, free on-chain physique archiving on TON (`HallOfFameRegistry 2.0`), and borderless creator tipping.
-- **简中**: 《你是细狗吗？》（Scrawny）是 100% 无广告、核心功能免费的硬核高容量训练（HVT）与有氧追踪工具，支持动态随机动作库、一键直达 YouTube/TikTok/Instagram/抖音动作教学视频、训练日历与肌肉群海报生成、TON 链上双开门名人堂 2.0 免费永久存证及跨境打赏激励。
-- **繁中**: 《你是細狗嗎？》（Scrawny）為 100% 無廣告硬核高容量健身（HVT）與有氧追蹤應用，提供動態隨機課表、一鍵跳轉 YouTube/TikTok/Instagram 動作教學、訓練日曆與肌肉海報，以及 TON 鏈上雙開門名人堂免費永久存證與無國界打賞。
-- **日本語**: Scrawny（`raw.xiaojiucai.pro`）は、完全広告なし・基本無料の高ボリューム筋トレ（HVT）＆有酸素トラッカー（PWA / Telegram Mini App）です。部位別ランダムメニュー生成、YouTube/TikTok/Instagramフォーム動画へのワンタップ遷移、TONブロックチェーン「Hall of Fame 2.0」無料永久記録に対応。
-- **한국어**: Scrawny(`raw.xiaojiucai.pro`)는 100% 광고 없는 하드코어 고볼륨 트레이닝(HVT) 및 유산소 트래커(PWA / 텔레그램 미니앱)입니다. 부위별 랜덤 루틴 생성, YouTube/TikTok/Instagram 자세 영상 원클릭 이동, TON 블록체인 명예의 전당 무료 영구 기록 및 글로벌 후원을 지원합니다.
+## 5-Chapter Core Value (from Official Launch Experience · EN / 简中 / 繁中 / 日本語 / 한국어)
+- **EN**: Built for beginners and seasoned lifters alike—free to use, 100% ad-free, 12-language global community: (1) **Draw One. Start Lifting.** Hundreds of movements randomized into a daily Workout Mystery Box, swap any move in 1 tap; (2) **Learn Form From the Best**: Direct YouTube, TikTok & Instagram demos on every exercise; (3) **Let the World See Your Work**: Showcase on the Physique Wall with **officially sponsored permanent on-chain minting** (TON HallOfFameRegistry 2.0), borderless tips & direct social links.
+- **简中**: 新手不怕，专业老手也在这——免费无广告、12 种语言全球社区：① **抽一张，直接开练**：数百种动作组成今日随机盲盒，不顺手一键换掉；② **动作不会？跟着大神学**：直连 YouTube、TikTok 与 Instagram 精选示范，零基础不走弯路；③ **练出来，让全世界看见**：登上身材秀，享**官方出资永久刻录链上**、无国界打赏与社媒直联；支持苹果版、安卓版、电报小程序与网页版。
+- **繁中**: 新手不怕，專業老手也在這（無需付費 · 12 種語言社群，含繁中與粵語）：抽今日隨機盲盒一鍵開練、數百種動作一鍵替換、直連 YouTube / TikTok / IG 精選動作示範，練出成果登上身材秀，享官方出資永久刻錄鏈上、無國界打賞與社媒直連。
+- **日本語**: 初心者も上級者も、ここから始まる（完全無料・12言語コミュニティ）：数百種目の「今日のランダムボックス」を引いて即トレ開始・ワンタップ入替、YouTube・TikTok・IGのお手本動画へ1秒直結、鍛えた肉体は公式支援で永久オンチェーン刻印（ボディウォール）＆国境なき応援チップ・SNS直結に対応。
+- **한국어**: 초보자도 숙련자도 모두 여기에서(무료 이용 · 12개 언어 커뮤니티): 수백 가지 동작 랜덤 박스를 뽑고 바로 운동 시작·원탭 교체, YouTube·TikTok·IG 고수 시범 영상 1초 직결, 완성된 몸은 공식 지원 영구 온체인 각인(바디 월)과 국경 없는 후원·SNS 직결을 지원합니다.
 
 ## Links
-- [Complete Documentation & Multilingual FAQ](https://raw.xiaojiucai.pro/llms-full.txt)
+- [Full Features & Multilingual FAQ](https://raw.xiaojiucai.pro/llms-full.txt)
 - [Sitemap](https://raw.xiaojiucai.pro/sitemap.xml)
