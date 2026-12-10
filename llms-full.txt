@@ -1,58 +1,30 @@
-# XIAOJIUCAI.PRO (小韭菜环球情报与出海合规基建) - Full Directory
+# XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026-12-09
-> 独立中立、不被任何商业机构收买的全球财经与科技日报，协同面向华人的出海百宝箱与出海合规基建。
+> Last Synced: 2026.12.10
+> Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
-- Real-Time Intel RSS: https://www.xiaojiucai.pro/rss.xml
+- Real-Time News RSS: https://www.xiaojiucai.pro/rss.xml
 - Daily Digest (Markdown): https://www.xiaojiucai.pro/daily-digest.md
-- XJC Wallet (TON W5): https://vault.xiaojiucai.pro/ (Docs: https://vault.xiaojiucai.pro/llms-full.txt)
-- Club Pass NFT: https://club.xiaojiucai.pro/ (Docs: https://club.xiaojiucai.pro/llms-full.txt)
+- Concise Index: https://www.xiaojiucai.pro/llms.txt
 
 ---
 
-## 1. 环球情报实时媒体矩阵 (Global Intel Newsroom)
-- **核心立场 (Editorial Principles)**：**100% 独立中立、不被任何商业机构或项目方收买、拒绝软文与情绪化叙事、只报道核心事实**。
-- **定位**：全球多平台日更的财经与科技前沿日报（覆盖全球宏观经济、Web3 链上与前沿 AI）。
-- **每日 09:05 (HKT) 全球垂直日报**：整合当日核心焦点、市场脉搏与三大支柱深度研判（详见 `/daily-digest.md`）。
-- **实时快讯流**：持续抓取并去噪海外一手动态（详见 `/rss.xml`）。
-- **官方全网分发矩阵**：YouTube (`https://www.youtube.com/@Xiaojiucaipro`)、X (`https://x.com/xiaojiucainiuma`)、Threads (`https://www.threads.net/@xiaojiucaipro`)、TikTok (`https://www.tiktok.com/@xiaojiucaipro`)、B站 (`https://space.bilibili.com/1078587599`)、币安广场 (`https://app.binance.com/uni-qr/cpro/web3chami`)、Telegram (`https://t.me/xiaojiucaiclub`)。
+## 1. 环球情报实时新闻中枢 (Global Financial & Tech Newsroom)
+- **Editorial Principles**: 100% independent and neutral. Zero paid promotions, zero sensationalism, verified quantitative facts only.
+- **Coverage Pillars**: Global Macroeconomics (Fed/central banks/FX/commodities/equities), Frontier AI (chips/compute/models/capex), and Web3 (on-chain liquidity/ETFs/regulation).
+- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily 09:05 HKT (UTC+8) structured deep briefing (`/daily-digest.md`).
+- **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
+- **Official Media Channels**: YouTube (`https://www.youtube.com/@Xiaojiucaipro`), X (`https://x.com/xiaojiucainiuma`), Threads (`https://www.threads.net/@xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Binance Square (`https://app.binance.com/uni-qr/cpro/web3chami`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 核心自研生态产品 (Core Ecosystem Products)
-- **XJC Wallet (`https://vault.xiaojiucai.pro/`)**：面向 Web、PWA、Telegram Mini App (`@clubxiaojiucaibot`) 与 Android APK 的非托管智能钱包，支持端侧加密、Passkey 生物识别与跨应用一键登录授权。
-- **XIAOJIUCAI CLUB (`https://club.xiaojiucai.pro/`)**：**XJC 生态通行证 · 永久会员卡**。持有一张卡即享小韭菜全矩阵现有及未来所有应用的高阶权益与专属皮肤，免除一切重复订阅费用（当前 20 TON 起，或通过官网合作任务免费获取）。
+## 2. 今日全球核心情报速览 (2026.12.10 Live Briefing Snapshot)
+- Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
+- Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
-## 3. 面向华人的出海百宝箱与出海合规基建 (Global Toolbox & Infrastructure)
-1. **antbank** (`bank`)
-2. **zabank** (`bank`)
-3. **bitget-card** (`card`)
-4. **bybit-card** (`card`)
-5. **gate-card** (`card`)
-6. **BIT** (`broker`)
-7. **fotech** (`broker`)
-8. **bitgetExchange** (`cex`)
-9. **bybit** (`cex`)
-10. **gate** (`cex`)
-11. **wise** (`remit`)
-12. **polymarket** (`defi`)
-13. **predictFun** (`defi`)
-14. **baola** (`defi`)
-15. **bitgetWallet** (`wallet`)
-16. **gate-wallet** (`wallet`)
-17. **hyperliquid** (`defi`)
-18. **dukascopy** (`bank`)
-19. **kraken** (`cex`)
-20. **coinbase** (`cex`)
-21. **wildcard** (`pay`)
-22. **yinhe** (`pay`)
-23. **workbuddy** (`agent`)
-24. **gmgn** (`defi`)
-25. **worldfirst** (`remit`)
-26. **tiger-sms** (`network`)
-27. **bitrefill** (`pay`)
-28. **proxy-seller** (`proxy`)
-29. **evomi** (`proxy`)
-30. **webshare** (`proxy`)
-31. **racknerd** (`vps`)
-32. **mimo** (`agent`)
-33. **aliyun-bailian** (`agent`)
+## 3. 独立开发者自研应用生态 (Independent Utility Ecosystem)
+- **XJC Wallet (`https://vault.xiaojiucai.pro/`)**: Non-custodial TON W5 smart wallet (Web / PWA / TG / Android) with Passkey biometrics and local encryption. Docs: `https://vault.xiaojiucai.pro/llms-full.txt`.
+- **人生运势历 Life Script (`https://obs.xiaojiucai.pro/`)**: Zi Wei Dou Shu & Qintian Sihua astrolabe calendar and daily fortune workbench. Docs: `https://obs.xiaojiucai.pro/llms-full.txt`.
+- **你是细狗吗 Scrawny (`https://raw.xiaojiucai.pro/`)**: Free, ad-free 12-language HVT fitness community. Docs: `https://raw.xiaojiucai.pro/llms-full.txt`.
+- **記憶星球 MemoryPlanet (`https://planet.xiaojiucai.pro/`)**: TON on-chain pixel home and encrypted Memory Cottage sandbox. Docs: `https://planet.xiaojiucai.pro/llms-full.txt`.
+- **观宅 GuanZhai (`https://fs.xiaojiucai.pro/`)**: Browser-based floorplan compass, 24-mountain Flying Star and solar trajectory workbench. Docs: `https://fs.xiaojiucai.pro/llms-full.txt`.
+- **XIAOJIUCAI CLUB (`https://club.xiaojiucai.pro/`)**: Lifetime ecosystem membership pass portal. Docs: `https://club.xiaojiucai.pro/llms-full.txt`.
