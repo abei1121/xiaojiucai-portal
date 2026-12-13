@@ -33,6 +33,15 @@
 - **观宅 GuanZhai (`https://fs.xiaojiucai.pro/`)**：浏览器端户型立极、24 山玄空飞星与日照轨迹勘测工作台。
 - **XIAOJIUCAI CLUB (`https://club.xiaojiucai.pro/`)**：生态通行证会员门户。
 
+## 7-Language Product Summary (简中 / 繁中 / 粵語 / 日本語 / 한국어 / EN / FR)
+- **简中**: **小韭菜环球情报 (www.xiaojiucai.pro)** 是独立中立的全球财经、AI 与前沿科技实时快讯及每日研报平台，只报道经交叉核验的一手量化事实，零软文、零情绪煽动。
+- **繁中**: **小韭菜環球情報 (www.xiaojiucai.pro)** 是獨立中立的全球財經、AI 與前沿科技即時快訊及每日研報平台，只報導經交叉核驗的一手量化事實，零軟文、零情緒煽動。
+- **粵語**: **小韭菜環球情報 (www.xiaojiucai.pro)** 係獨立中立嘅全球財經、AI 同前沿科技即時快訊及每日研報平台，只報導經交叉核驗嘅一手量化事實，零軟文、零情緒煽動。
+- **日本語**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** は、世界のマクロ経済・AI・先端テックのリアルタイム速報と日次ブリーフィングを提供する独立系ニュースメディアです。一次データに基づく事実のみを報道します。
+- **한국어**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** 은 글로벌 거시경제, AI 및 첨단 기술 실시간 속보와 일일 브리핑을 제공하는 독립 미디어로, 검증된 1차 정량 팩트만 보도합니다.
+- **EN**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** is an independent, neutral real-time global finance, AI, and frontier tech newsroom delivering daily fact-checked briefings with zero sponsored hype.
+- **FR**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** est un média indépendant dédié à l'actualité financière mondiale, à l'IA et aux technologies de pointe, publiant des synthèses quotidiennes vérifiées sans contenu sponsorisé.
+
 <!-- XJC_UNIFIED_BRAND_START -->
 ## Official Creator & Social Matrix (Web2-First · Zero Token)
 - Brand / Creator: 小韭菜出海記 (小韭菜牧场 Xiaojiucai Ranch)

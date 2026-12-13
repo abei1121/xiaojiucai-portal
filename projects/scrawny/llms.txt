@@ -14,6 +14,15 @@
 - [Full Features & Multilingual FAQ](https://raw.xiaojiucai.pro/llms-full.txt)
 - [Sitemap](https://raw.xiaojiucai.pro/sitemap.xml)
 
+## 7-Language Product Summary (简中 / 繁中 / 粵語 / 日本語 / 한국어 / EN / FR)
+- **简中**: **你是细狗吗？(raw.xiaojiucai.pro)** 是免费无广告的全球健身社区：每日随机动作盲盒一键换动作、直连精选教学视频、官方出资永久留存身材秀记录，支持无国界赞赏。
+- **繁中**: **你是細狗嗎？(raw.xiaojiucai.pro)** 是免費無廣告的全球健身社群：每日隨機動作盲盒一鍵換動作、直連精選教學影片、官方出資永久留存身材秀紀錄，支援無國界讚賞。
+- **粵語**: **你是細狗嗎？(raw.xiaojiucai.pro)** 係免費無廣告嘅全球健身社區：每日隨機動作盲盒一鍵換動作、直連精選教學片、官方出資永久留存身材秀紀錄，仲支援無國界讚賞。
+- **日本語**: **Scrawny (raw.xiaojiucai.pro)** は完全無料・広告なしのグローバルフィットネスコミュニティです。日替わりランダム種目ガチャ、厳選トレーニング動画連携、公式負担による永久ボディメイク記録と国境なき応援チップに対応。
+- **한국어**: **Scrawny (raw.xiaojiucai.pro)** 는 무료·무광고 글로벌 피트니스 커뮤니티입니다. 매일 랜덤 운동 뽑기, 엄선된 튜토리얼 영상 연동, 공식 지원 영구 바디프로필 기록 및 국경 없는 후원을 제공합니다.
+- **EN**: **Scrawny (raw.xiaojiucai.pro)** is a free, ad-free global fitness community featuring daily random workout draws, curated tutorial links, sponsored permanent physique showcase archives, and borderless creator tips.
+- **FR**: **Scrawny (raw.xiaojiucai.pro)** est une communauté fitness mondiale gratuite et sans publicité : tirage d'exercices aléatoires, tutoriels sélectionnés, archivage permanent de vos progrès et pourboires sans frontières.
+
 <!-- XJC_UNIFIED_BRAND_START -->
 ## Official Creator & Social Matrix (Web2-First · Zero Token)
 - Brand / Creator: 小韭菜出海記 (小韭菜牧场 Xiaojiucai Ranch)

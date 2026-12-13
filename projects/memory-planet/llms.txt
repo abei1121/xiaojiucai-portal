@@ -14,6 +14,15 @@
 - [Full Architecture & Multilingual FAQ](https://planet.xiaojiucai.pro/llms-full.txt)
 - [Sitemap](https://planet.xiaojiucai.pro/sitemap.xml)
 
+## 7-Language Product Summary (简中 / 繁中 / 粵語 / 日本語 / 한국어 / EN / FR)
+- **简中**: **记忆星球 (planet.xiaojiucai.pro)** 是用去中心化账本实现永久留存的温暖像素家园：永久数字地契、100% 免费搭小屋花园、卖地不丢记忆的加密记忆小屋（支持 24 位亲友密码锁）与 250 款免费盲盒。
+- **繁中**: **記憶星球 (planet.xiaojiucai.pro)** 是用去中心化帳本實現永久留存的溫暖像素家園：永久數位地契、100% 免費搭小屋花園、賣地不丟記憶的加密記憶小屋（支援 24 位親友密碼鎖）與 250 款免費盲盒。
+- **粵語**: **記憶星球 (planet.xiaojiucai.pro)** 係用去中心化帳本實現永久留存嘅溫暖像素家園：永久數碼地契、100% 免費起屋仔花園、賣地唔會冇咗記憶嘅加密記憶小屋（支援 24 位親友密碼鎖）同 250 款免費盲盒。
+- **日本語**: **MemoryPlanet (planet.xiaojiucai.pro)** は、大切な思い出を永久に残せる温かなピクセルワールドです。永久デジタル地権、無料のコテージ＆庭づくり、土地を手放しても消えない暗号化メモリーコテージ（24桁パスコード共有可）、250種の無料ガチャを楽しめます。
+- **한국어**: **MemoryPlanet (planet.xiaojiucai.pro)** 은 소중한 추억을 영구히 보존하는 따뜻한 픽셀 월드입니다. 영구 디지털 토지 증서, 무료 오두막·정원 꾸미기, 땅을 팔아도 사라지지 않는 암호화 메모리 오두막(24자리 비밀번호 공유) 및 250종 무료 뽑기를 제공합니다.
+- **EN**: **MemoryPlanet (planet.xiaojiucai.pro)** is a cozy pixel world built for permanent digital memories: immutable land deeds, 100% free cottages and gardens, encrypted Memory Cottages that survive land sales (with 24-char family passcodes), and 250 free collectibles.
+- **FR**: **MemoryPlanet (planet.xiaojiucai.pro)** est un monde pixel chaleureux conçu pour préserver vos souvenirs à jamais : titres fonciers immuables, maisons et jardins 100 % gratuits, chalets chiffrés indépendants (code familial à 24 caractères) et 250 objets gratuits.
+
 <!-- XJC_UNIFIED_BRAND_START -->
 ## Official Creator & Social Matrix (Web2-First · Zero Token)
 - Brand / Creator: 小韭菜出海記 (小韭菜牧场 Xiaojiucai Ranch)
