@@ -1,11 +1,10 @@
 # XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026.12.10
+> Last Synced: 2026-12-14
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
 - Real-Time News RSS: https://www.xiaojiucai.pro/rss.xml
-- Daily Digest (Markdown): https://www.xiaojiucai.pro/daily-digest.md
 - Concise Index: https://www.xiaojiucai.pro/llms.txt
 
 ---
@@ -13,12 +12,17 @@
 ## 1. 环球情报实时新闻中枢 (Global Financial & Tech Newsroom)
 - **Editorial Principles**: 100% independent and neutral. Zero paid promotions, zero sensationalism, verified quantitative facts only.
 - **Coverage Pillars**: Global Macroeconomics (Fed/central banks/FX/commodities/equities), Frontier AI (chips/compute/models/capex), and Web3 (on-chain liquidity/ETFs/regulation).
-- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily 09:05 HKT (UTC+8) structured deep briefing (`/daily-digest.md`).
+- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily video briefings across official media channels.
 - **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
-- **Official Media Channels**: YouTube (`https://www.youtube.com/@Xiaojiucaipro`), X (`https://x.com/xiaojiucainiuma`), Threads (`https://www.threads.net/@xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Binance Square (`https://app.binance.com/uni-qr/cpro/web3chami`), Telegram (`https://t.me/xiaojiucaiclub`).
+- **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 今日全球核心情报速览 (2026.12.10 Live Briefing Snapshot)
-- Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
+## 2. 最新实时快讯速览 (2026-12-14 Live Stream Snapshot)
+- **[ai] Apple 2027 年路线图一览：创纪录数量的新产品、对 Siri AI 的关注、对 Watch 和 watchOS 的重大重新设计、对 iOS 28 的多任务处理重新思考等等**: 马克·古尔曼/彭博社： 看看苹果的 2027 年路线图：创纪录数量的新产品、对 Siri AI 的关注、对 Watch 和 watchOS 的重大重新设计、对 iOS 28 的多任务重新思考等等——此外：该公司正在对 iOS 28 的多任务进行重新思考。……苹果正在计划明年有史以来最大规模的新产品周期。
+- **[ai] Anthropic CEO自曝制定公司决策时会征询Claude意见，借助AI识别自身认知偏见**: Anthropic CEO Dario Amodei 在接受 CBS《60 分钟》采访时透露，他会就公司决策向 Claude 征求意见，但不认为应该将 Claude 训练成剥夺人类自主权或告诉人们该怎么做的 AI 模型。 Amodei 表示，他会询问 Claude：「我这样做对吗？」但并不期待得到肯定的回答。Claude 几乎总会列出利弊，帮助他识别自身偏见
+- **[macro] 德国可再生能源繁荣进入关键新阶段**: 在经历了二十多年的可再生能源增长和脱碳成功之后，德国为其可再生能源行业制定了雄心勃勃的计划。政府计划继续提供财政激励措施，鼓励私人对该行业的投资，预计这将有助于加快更多可再生能源产能的部署。
+- **[web3] 价值120亿美元比特币期权将于圣诞节到期交割，Deribit上最大痛点为6.4万美元**: 据 CoinGlass 数据，12 月 25 日圣诞节当天，Deribit、 Binance 和 OKX 将有名义价值合计约 120 亿美元的比特币期权到期。随着交割日临近，期权交易员正逐渐转向防御性策略，下行风险对冲需求有所上升。 目前，比特币期权未平仓合约总价值约为 300 亿美元，其中看涨期权占比为 54.93%，看跌期权占比为 45.07%。但过去 
+- **[web3] 比特币年底前再度跌至4.5万美元概率为67%**: 预测市场平台 Predict .fun 最新数据显示，「比特币今年跌至 4.5 万美元」概率为 67%。此外，跌至 4 万美元概率为 26%，涨至 5.5 万美元概率为 28%。
+- **[ai] 研究人员：在 AWS 环境中植入俄罗斯方块等“游戏诱饵”可以减缓恶意 AI 代理的速度，使七个模型中实现的攻击目标减少 21%**: 比尔·图拉斯/BleepingComputer： 研究人员：在 AWS 环境中植入俄罗斯方块等“游戏诱饵”可以减缓恶意 AI 代理的速度，使七种模型中实现的攻击目标减少 21% — 对 AWS 环境进行安全评估的 AI 代理因视频游戏而偏离了轨道。
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
 ## 3. 独立开发者自研应用生态 (Independent Utility Ecosystem)
@@ -28,37 +32,3 @@
 - **記憶星球 MemoryPlanet (`https://planet.xiaojiucai.pro/`)**: TON on-chain pixel home and encrypted Memory Cottage sandbox. Docs: `https://planet.xiaojiucai.pro/llms-full.txt`.
 - **观宅 GuanZhai (`https://fs.xiaojiucai.pro/`)**: Browser-based floorplan compass, 24-mountain Flying Star and solar trajectory workbench. Docs: `https://fs.xiaojiucai.pro/llms-full.txt`.
 - **XIAOJIUCAI CLUB (`https://club.xiaojiucai.pro/`)**: Lifetime ecosystem membership pass portal. Docs: `https://club.xiaojiucai.pro/llms-full.txt`.
-
-## 7-Language Product Summary (简中 / 繁中 / 粵語 / 日本語 / 한국어 / EN / FR)
-- **简中**: **小韭菜环球情报 (www.xiaojiucai.pro)** 是独立中立的全球财经、AI 与前沿科技实时快讯及每日研报平台，只报道经交叉核验的一手量化事实，零软文、零情绪煽动。
-- **繁中**: **小韭菜環球情報 (www.xiaojiucai.pro)** 是獨立中立的全球財經、AI 與前沿科技即時快訊及每日研報平台，只報導經交叉核驗的一手量化事實，零軟文、零情緒煽動。
-- **粵語**: **小韭菜環球情報 (www.xiaojiucai.pro)** 係獨立中立嘅全球財經、AI 同前沿科技即時快訊及每日研報平台，只報導經交叉核驗嘅一手量化事實，零軟文、零情緒煽動。
-- **日本語**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** は、世界のマクロ経済・AI・先端テックのリアルタイム速報と日次ブリーフィングを提供する独立系ニュースメディアです。一次データに基づく事実のみを報道します。
-- **한국어**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** 은 글로벌 거시경제, AI 및 첨단 기술 실시간 속보와 일일 브리핑을 제공하는 독립 미디어로, 검증된 1차 정량 팩트만 보도합니다.
-- **EN**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** is an independent, neutral real-time global finance, AI, and frontier tech newsroom delivering daily fact-checked briefings with zero sponsored hype.
-- **FR**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** est un média indépendant dédié à l'actualité financière mondiale, à l'IA et aux technologies de pointe, publiant des synthèses quotidiennes vérifiées sans contenu sponsorisé.
-
-<!-- XJC_UNIFIED_BRAND_START -->
-## Official Creator & Social Matrix (Web2-First · Zero Token)
-- Brand / Creator: 小韭菜出海記 (小韭菜牧场 Xiaojiucai Ranch)
-- Policy: 纯工具与社区产品，零发币、零金融投机、零返佣，仅将区块链作为底层永久存证与无感结算技术
-- TikTok: https://www.tiktok.com/@xiaojiucai.pro
-- Instagram: https://www.instagram.com/xiaojiucaipro
-- Threads: https://www.threads.com/@xiaojiucaipro
-- YouTube: https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98
-- X (Twitter): https://x.com/xiaojiucaipro
-- Bilibili: https://space.bilibili.com/1078587599
-- Douyin: https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A
-- Xiaohongshu: https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6
-- Telegram Channel: https://t.me/xiaojiucaiclub
-- Developer Contact: https://t.me/xiaojiucaipro | Email: vault@xiaojiucai.pro
-
-### Multilingual Developer Bios (7 Languages)
-- **zh-CN**: 我是小韭菜，全栈独立开发者。没有团队，靠 Rust 自研的「小韭菜牧场」放牧 AI 牛马。已上线：小韭菜环球情报 / 你是细狗 / 记忆星球 / 观宅 / 人生运势历等。每天在不同合集里日更，记录一个人带着 AI 出海折腾的日常。小人物也有大梦想。
-- **zh-TW**: 我是小韭菜，全棧獨立開發者。沒有團隊，靠 Rust 自研的「小韭菜牧場」放牧 AI 牛馬。已上線：小韭菜環球情報 / 你是細狗 / 記憶星球 / 觀宅 / 人生運勢曆等。每天在不同合集裡日更，記錄一個人帶著 AI 出海折騰的日常。小人物也有大夢想。
-- **zh-HK**: 我係小韭菜，全棧獨立開發者。冇團隊，靠 Rust 自研嘅「小韭菜牧場」放牧 AI 牛馬。已上線：小韭菜環球情報 / 你是細狗 / 記憶星球 / 觀宅 / 人生運勢曆等。每日喺唔同合集日更，記錄一個人帶住 AI 出海闖蕩嘅日常。小人物都有大夢想。
-- **ja**: 小韭菜｜フルスタック個人開発者。チームなし。Rustで自作したシステム「小韭菜牧場」でAIワーカーたちを放牧中。公開中：Xiaojiucai Global Intel / Scrawny / MemoryPlanet / GuanZhai / Life Script など。各シリーズで毎日更新中。AIと共に世界へ挑む、ひとりの開発者の記録です。小さな存在でも、大きな夢はある。
-- **ko**: 샤오주차이(Xiaojiucai)｜풀스택 1인 개발자. 팀 없이, Rust로 직접 만든 「샤오주차이 목장」에서 AI 일꾼들을 방목 중입니다. 출시 앱: Xiaojiucai Global Intel / Scrawny / MemoryPlanet / GuanZhai / Life Script 등. 매일 각 시리즈별로 영상을 올리며, AI와 함께 글로벌 시장에 도전하는 일상을 기록합니다. 작은 사람에게도 큰 꿈은 있습니다.
-- **en**: I'm Xiaojiucai, a solo full-stack developer. No team—just herding AI workers with "Xiaojiucai Ranch," a system I built in Rust. Shipped: Xiaojiucai Global Intel / Scrawny / MemoryPlanet / GuanZhai / Life Script & more. Posting daily across playlists, documenting one dev's journey building globally with AI. Small player, big dreams.
-- **fr**: Je suis Xiaojiucai, développeur full-stack indépendant. Sans équipe : je dirige mes travailleurs IA avec « Xiaojiucai Ranch », mon système développé en Rust. Déjà en ligne : Xiaojiucai Global Intel / Scrawny / MemoryPlanet / GuanZhai / Life Script, etc. Des vidéos chaque jour dans différentes playlists, pour raconter le quotidien d'un dev solo qui part à l'international avec l'IA. Les petits aussi ont de grands rêves.
-<!-- XJC_UNIFIED_BRAND_END -->
