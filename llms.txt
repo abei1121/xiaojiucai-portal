@@ -26,7 +26,7 @@
 - **官方 Telegram 频道**: https://t.me/xiaojiucaiclub
 
 ## 4. 独立开发者自研应用矩阵 (Independent Utility Matrix)
-- **XJC Wallet (`https://vault.xiaojiucai.pro/`)**：TON W5 端侧加密非托管钱包（Web / PWA / TG / Android）。
+- **XJC 账号 / XJC Account (`https://vault.xiaojiucai.pro/`)**：无国界去中心化生态账号与会员凭证工具（Web / PWA / TG / Android），支持 Google / Telegram / Passkey 登录，端侧加密、平台不托管资产。
 - **人生运势历 Life Script (`https://obs.xiaojiucai.pro/`)**：正统紫微斗数与钦天四化历法排盘工具。
 - **你是细狗吗 Scrawny (`https://raw.xiaojiucai.pro/`)**：免费无广告 12 语言全球 HVT 健身训练社区。
 - **記憶星球 MemoryPlanet (`https://planet.xiaojiucai.pro/`)**：TON 链上像素记忆小屋与家园沙盒。
