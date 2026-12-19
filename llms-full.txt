@@ -1,6 +1,6 @@
 # XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026-12-14
+> Last Synced: 2026-12-19
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -16,13 +16,13 @@
 - **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 最新实时快讯速览 (2026-12-14 Live Stream Snapshot)
-- **[ai] Apple 2027 年路线图一览：创纪录数量的新产品、对 Siri AI 的关注、对 Watch 和 watchOS 的重大重新设计、对 iOS 28 的多任务处理重新思考等等**: 马克·古尔曼/彭博社： 看看苹果的 2027 年路线图：创纪录数量的新产品、对 Siri AI 的关注、对 Watch 和 watchOS 的重大重新设计、对 iOS 28 的多任务重新思考等等——此外：该公司正在对 iOS 28 的多任务进行重新思考。……苹果正在计划明年有史以来最大规模的新产品周期。
-- **[ai] Anthropic CEO自曝制定公司决策时会征询Claude意见，借助AI识别自身认知偏见**: Anthropic CEO Dario Amodei 在接受 CBS《60 分钟》采访时透露，他会就公司决策向 Claude 征求意见，但不认为应该将 Claude 训练成剥夺人类自主权或告诉人们该怎么做的 AI 模型。 Amodei 表示，他会询问 Claude：「我这样做对吗？」但并不期待得到肯定的回答。Claude 几乎总会列出利弊，帮助他识别自身偏见
-- **[macro] 德国可再生能源繁荣进入关键新阶段**: 在经历了二十多年的可再生能源增长和脱碳成功之后，德国为其可再生能源行业制定了雄心勃勃的计划。政府计划继续提供财政激励措施，鼓励私人对该行业的投资，预计这将有助于加快更多可再生能源产能的部署。
-- **[web3] 价值120亿美元比特币期权将于圣诞节到期交割，Deribit上最大痛点为6.4万美元**: 据 CoinGlass 数据，12 月 25 日圣诞节当天，Deribit、 Binance 和 OKX 将有名义价值合计约 120 亿美元的比特币期权到期。随着交割日临近，期权交易员正逐渐转向防御性策略，下行风险对冲需求有所上升。 目前，比特币期权未平仓合约总价值约为 300 亿美元，其中看涨期权占比为 54.93%，看跌期权占比为 45.07%。但过去 
-- **[web3] 比特币年底前再度跌至4.5万美元概率为67%**: 预测市场平台 Predict .fun 最新数据显示，「比特币今年跌至 4.5 万美元」概率为 67%。此外，跌至 4 万美元概率为 26%，涨至 5.5 万美元概率为 28%。
-- **[ai] 研究人员：在 AWS 环境中植入俄罗斯方块等“游戏诱饵”可以减缓恶意 AI 代理的速度，使七个模型中实现的攻击目标减少 21%**: 比尔·图拉斯/BleepingComputer： 研究人员：在 AWS 环境中植入俄罗斯方块等“游戏诱饵”可以减缓恶意 AI 代理的速度，使七种模型中实现的攻击目标减少 21% — 对 AWS 环境进行安全评估的 AI 代理因视频游戏而偏离了轨道。
+## 2. 最新实时快讯速览 (2026-12-19 Live Stream Snapshot)
+- **[web3] 富兰克林邓普顿以 33 亿美元跃居代币化美债发行商榜首，BENJI 系列市占约 21%**: 据 Crypto Briefing 引述 Token Terminal 数据，截至 12 月 19 日，富兰克林邓普顿（Franklin Templeton）在代币化美债市场规模达 33 亿美元（其中 BENJI 与 iBENJI 合计约 31 亿美元），超越 Circle 与 Securitize（均自 30 亿美元回落至 25 亿美元）升至首位，今年以来
+- **[web3] 美国公布太空比特币挖矿专利申请，拟部署太阳能自主卫星矿机**: 据 Bitcoin News 报道，美国专利局于 2026 年 11 月 26 日公布了一项太空比特币挖矿专利申请（申请号 20260379687，提交于 2025 年 5 月 20 日，目前仍待审批）。发明人 Nickolas Moran 提出在近地轨道（500–700 公里）及地球同步轨道（35,786 公里）部署自主比特币挖矿卫星，拟配备最高 25 k
+- **[macro] 受海况影响，伊朗已禁止霍尔木兹海峡内所有船只通行**: 据伊朗官方媒体报道，受强风和风暴海况影响，伊朗已禁止霍尔木兹海峡内所有船只通行，禁令持续至周日上午。
+- **[web3] 《比特币富豪的建国梦：从自由之邦到加勒比私人城市》**: 比特币早期投资者 Janssens 在尼维斯岛推进 Destiny 私人城市，规模约 10 亿美元、覆盖岛屿 12%。以“一平方米一票”治理，土地所有权绑定投票权，仍受现有宪法、选举与司法约束。项目以地产销售为主，设公共回报与奖学金等机制，初步已获一读法案、仍需立法与社会接受度。关键挑战为土地权属、治理公平、开发商问责及融资与履约。最终落地取决于销售进展与居
+- **[macro] 分析：2027年AI监管成市场最大变量，美国新国会立法议程以「可负担性」为核心**: 分析师 qinbafrank 发文梳理新一届美国国会（2027 年 1 月 3 日履新）的立法议程。众议院民主党领袖、候任议长杰弗里斯公布分层议程，以「可负担性」为核心。众议院首 100 小时将推动撤销共和党对 Medicaid 的削减、结束对伊朗战事、废除特朗普政府关税措施；第一个月恢复 ACA 税收抵免、禁止国会成员等联邦官员股票交易，并推进 AI「权利
+- **[web3] EVAA公布被盗细节：攻击者利用存款记账漏洞，借出约121万美元资产**: TON 生态借贷协议 EVAA Protocol 公布今日 Main Pool 安全事件经过。北京时间 12:07 至 13:30，该资金池遭攻击，约 796,299 枚 USDT、494,071 枚 TON 及少量其他资产被借出，合计约 121 万美元。Main Pool 于 14:51 暂停，LP、Alts 和 Stable 资金池随后也已暂停，目前所有
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
 ## 3. 独立开发者自研应用生态 (Independent Utility Ecosystem)
