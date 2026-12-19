@@ -1,6 +1,6 @@
 # XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026-12-19
+> Last Synced: 2026-12-20
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -16,13 +16,13 @@
 - **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 最新实时快讯速览 (2026-12-19 Live Stream Snapshot)
+## 2. 最新实时快讯速览 (2026-12-20 Live Stream Snapshot)
+- **[macro] 澳大利亚最大的未开发天然气资源面临融资短缺**: Woodside延长北西海湾项目至2070年，可加工第三方天然气；环保人士担忧对澳大利亚气候目标的影响。
 - **[web3] CryptoQuant创始人：将在2月前逐步建立长期仓位，比特币需要等待宏观底部出现**: CryptoQuant 创始人 Ki Young Ju 发文表示，比特币可能需要等待宏观底部出现。过去六个月标普 500 指数有 55% 的交易日收跌，1950 年以来此前 15 次出现类似情况时，股市随后都进一步下跌，见底的中位时间约为 10 周。 Ki Young Ju 表示不必急于入场，自己会在 2 月前逐步建立长期仓位。
+- **[ai] 欧塞亚CEO托马斯·布布勒访谈：AI对保险业影响及为何中国模型不可避免（李·哈里斯/金融**: 欧塞亚CEO托马斯·布布勒访谈：AI对保险业影响及为何中国模型不可避免（李·哈里斯/金融
 - **[web3] 《KAST：从一张卡开始的 Neobank 成长路径》**: （作者 Will 阿望） KAST 以稳定币消费卡起步，快速扩展至企业账户、团队卡、本地收付等；以“卡→转账/账户/储蓄”构建持续关系，争取以多元化收入覆盖前期投入。稳币驱动跨境支付与美元余额留存，未来通过财富管理、信贷等扩张，需本地牌照与合规、后台多本地接入以实现全球 Neobank。
 - **[web3] 比特币核心开发者：量子升级原「密码敏捷性」方案被简化，Waystone仅提供可选迁移**: 比特币核心开发者 Matt Corallo 发文谈及比特币后量子升级的历史与现状。他指出，过去几年开发者提出过 P2MR、P2TRv2、tripwire 等方案，核心目标不是立刻移除 secp256k1，而是实现「密码敏捷性」：让输出可包含多种密码方案的公钥，并在某种算法被判定不安全时迁移，同时设法禁用旧算法以避免资金被盗。但后量子方案在密钥派生、签名体积和
 - **[web3] Lightning Labs敦促节点运营者升级至LND v0.22-beta，旧版本将不再获得安全补丁**: Lightning Labs 敦促节点运营者升级至 LND v0.22-beta。该版本包含关键安全修复，目前是唯一受支持的 LND 版本。0.21 和 0.20 版本将不再获得更新，包括安全补丁。 LND 节点现在可以选择通过可重复使用的 BOLT 12 offers 接收付款，商户因此可以发布一个二维码，而不必为每位顾客生成新的付款请求。LND 可以通过
-- **[web3] 美国公开太空比特币挖矿专利申请，拟在近地轨道和地球静止轨道部署自主卫星**: 美国发明人 Nickolas Moran 提出的太空比特币挖矿专利申请已公布。该方案拟在近地轨道（500 至 700 公里）和距地球 35,786 公里的地球静止轨道部署自主比特币挖矿卫星。 拟议卫星将配备最高可产生 25 千瓦电力的高效太阳能阵列、相当于比特大陆 Antminer S21 XP 的辐射屏蔽 ASIC 矿机、将多余热量直接散入太空的热辐射器、
-- **[web3] 分析：12月17日恐慌出清较为彻底，或构成阶段性底部观察条件**: 分析师 Murphy 指出，比特币筹码集中度正在悄悄抬头，目前约 9.5%，尚未进入 13% 至 15% 以上的预警或高风险区。该指标底层逻辑与 URPD（UTXO 已实现价格分布）类似，会受到交易平台大规模钱包迁移影响。数据发布方 Glassnode 团队已确认，部分地址已被重新标记，实体调整后的计算逻辑会逐步消除迁移干扰。分析师坦言，上一次 10 月 2
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
 ## 3. 独立开发者自研应用生态 (Independent Utility Ecosystem)
