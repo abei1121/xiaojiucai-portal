@@ -1,6 +1,6 @@
 # XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026-12-20
+> Last Synced: 2026-12-21
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -17,13 +17,13 @@
 - **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 最新实时快讯速览 (2026-12-20 Live Stream Snapshot)
-- **[ai] 英国国防部与伦敦AI初创公司Valarian合作，构建安全的军事机密信息存储与共享系统**: 英国国防部与伦敦 AI 初创公司 Valarian 合作，打造安全军情信息存储与共享系统，以应对外部供应商依赖和冲突准备的担忧。
-- **[ai] GPT-6.3 Astra专治「波塞冬之吻」？888次流体模拟把高水花次数减半**: 博主 noclipepe 让 GPT-6.3 Astra 专门研究「波塞冬之吻」，也就是上厕所时水花反溅的问题。他称模型建出 6 种常见马桶截面、生成 48 种新造型并跑完 888 次流体模拟，选出的方案把高水花次数降低了约 53%。 这套寻优靠 Python 搜索脚本配合 C++ 二维流体求解器自动跑完。程序先测 6 种常见马桶和 24 种随机造型，再挑溅
-- **[web3] 链上侦探 | 某鲸鱼持有近34小时后平仓5,642万美元BTC与ETH多单，获利33.69万美元**: 某 Hyperliquid 鲸鱼在持有近 34 小时后，平仓价值 5,642 万美元的 BTC 和 ETH 多单，在不到 34 小时内获利 33.693 万美元。该鲸鱼 7 日盈亏为+31.247 万美元，胜率 50%。
-- **[web3] 巴西法院给「比特币法老」委内瑞拉籍妻子30天期限，须交出加密钱包以换取释放**: 据 Livecoins 报道，巴西里约热内卢联邦法院已给予 Glaidson Acácio dos Santos（即「比特币法老」）的委内瑞拉籍妻子 Mirelis Yoseline Diaz Zerpa 30 天期限，要求其交出尚未被司法冻结的加密钱包私钥和助记词。其预防性羁押的解除，以提交并经由法院全面核验这些访问数据为前提。 该传票由联邦法官 Rosá
-- **[web3] 比特币矿池 Luxor 上线 Stratum V2 协议，以防范算力劫持攻击**: 比特币挖矿服务商 Luxor 宣布，其矿池 Luxor Pool、矿机固件 LuxOS 及矿机管理平台 Commander 已支持 Stratum V2 协议，通过加密通信和矿池身份验证防范算力劫持攻击。此前，11 月 20 日发生的四起网络路由劫持攻击最高劫持算力达 1.9 EH/s，约占当时比特币全网算力的 0.2%。Luxor 称，其矿池未受到上述攻击
-- **[web3] 开发者发现 Solana 抗量子测试网存在资源计费缺陷，并提出修复方案**: Solana 生态开发者 nyk 表示，在抗量子测试网 Edgenet 的 Agave 5.0.0-alpha.2 版本中，攻击者理论上仅需花费 0.041 SOL，即可使单个区块约 86.9% 的计算容量无法得到利用。问题在于抗量子签名方案 ML-DSA-44 占用的数据空间远超现有 Ed25519 签名，但两者目前采用相同的签名收费及计算资源计量标准。n
+## 2. 最新实时快讯速览 (2026-12-21 Live Stream Snapshot)
+- **[ai] 微软首席执行官萨蒂亚纳德拉警告人工智能有利于网络攻击者并敦促实验室优先考虑防御**: 微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 同意摩根大通首席执行官杰米·戴蒙 (Jamie Dimon) 的观点，戴蒙将付费人工智能实验室用于网络防御与从纵火犯那里购买灭火器进行了比较。纳德拉希望网络安全团队能够尽早使用新模型和人工智能实验室，以仅以计算成本为代价提供防御。与此同时，像 Deepseek 这样免费提供的中国模型正在成为黑客越
+- **[web3] Coinbase比特币溢价指数已连续88日录得负值，现报-0.08%**: 据 CoinGlass 数据，Coinbase 比特币溢价指数已连续 88 日录得负值，最新报 -0.08%，美国市场购买力持续陷入低迷。 此前 8 月 24 日，Coinbase 比特币溢价指数自 5 月 19 日以来首次重新出现正值信号，报 0.0052%，一度终结连续 97 天的历史最长负溢价区间。 Coinbase 比特币溢价指数用于衡量 Coinb
+- **[macro] 巴基斯坦的太阳能热潮使其免受霍尔木兹危机的影响**: 巴基斯坦正在通过更加多样化的方式推行国家能源安全战略，以减少对燃料进口的严重依赖并加强国家安全。继二月份美国和以色列对伊朗发动袭击之后，巴基斯坦实施了近一年的能源贸易限制，并随后对重要的霍尔木兹海峡的过境实施了限制，巴基斯坦正计划通过扩大其可再生能源产能来摆脱化石燃料进口。对于巴基斯坦来说，能源安全等同于国家安全已经变得很清楚。政府现。
+- **[web3] Chainalysis：朝鲜黑客转移被盗稳定币平均仅需29分钟，但套现仍需数月**: 区块链分析机构 Chainalysis 在《2027 年加密犯罪报告》中指出，朝鲜黑客的洗钱速度显著加快，被盗稳定币在朝鲜关联钱包中的平均停留时间已从超过 24 小时缩短至约 29 分钟，但将被盗加密资产实际套现仍需数月时间。 在今年 10 月 Binance 遭遇的创纪录 64 亿美元盗窃事件中，攻击者平均每 25 秒创建一个新钱包，并在数日内将资金分散至
+- **[ai] 科技公司正在利用服务条款来阻止独立的人工智能测试**: 斯坦福大学的研究人员分析了来自科技公司和其他提供商的 30,000 多套服务条款和许可协议。 2019 年至 2026 年间，限制测试的产品协议比例上升了约 70%，这些限制在年收入超过 10 亿美元的软件公司中尤其常见。它们会让独立研究人员更难评估人工智能系统的安全性和质量。 科技公司正在使用服务条款来阻止独立人工智能测试一文首先出现在 The Decod
+- **[ai] 美股韩股周一价格预告：Anthropic盘前预计跌超3%，英伟达、美光均跌超1%，韩股基本持平**: 在传统市场周末休市期间，「链上纳斯达克」Trade.xyz 通过永续合约形式实现连续交易与实时价格发现，提前定价周一美股、韩股行情。目前 Trade.xyz 上热门美股标的多数较周五收盘价下跌： Anthropic（ANT）现报 150.37 美元，较周五收盘价 155.07 美元下跌 3.03%； 闪迪（SNDK）现报 90.94 美元，较周五收盘价 92
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
