@@ -5,6 +5,7 @@
 
 - Primary URL: https://www.xiaojiucai.pro/
 - Real-Time News RSS: https://www.xiaojiucai.pro/rss.xml
+- Daily Digest (Markdown): https://www.xiaojiucai.pro/daily-digest.md
 - Concise Index: https://www.xiaojiucai.pro/llms.txt
 
 ---
@@ -17,12 +18,13 @@
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
 ## 2. 最新实时快讯速览 (2026-12-20 Live Stream Snapshot)
+- **[ai] 英国国防部与伦敦AI初创公司Valarian合作，构建安全的军事机密信息存储与共享系统**: 英国国防部与伦敦 AI 初创公司 Valarian 合作，打造安全军情信息存储与共享系统，以应对外部供应商依赖和冲突准备的担忧。
+- **[ai] GPT-6.3 Astra专治「波塞冬之吻」？888次流体模拟把高水花次数减半**: 博主 noclipepe 让 GPT-6.3 Astra 专门研究「波塞冬之吻」，也就是上厕所时水花反溅的问题。他称模型建出 6 种常见马桶截面、生成 48 种新造型并跑完 888 次流体模拟，选出的方案把高水花次数降低了约 53%。 这套寻优靠 Python 搜索脚本配合 C++ 二维流体求解器自动跑完。程序先测 6 种常见马桶和 24 种随机造型，再挑溅
+- **[web3] 链上侦探 | 某鲸鱼持有近34小时后平仓5,642万美元BTC与ETH多单，获利33.69万美元**: 某 Hyperliquid 鲸鱼在持有近 34 小时后，平仓价值 5,642 万美元的 BTC 和 ETH 多单，在不到 34 小时内获利 33.693 万美元。该鲸鱼 7 日盈亏为+31.247 万美元，胜率 50%。
+- **[web3] 巴西法院给「比特币法老」委内瑞拉籍妻子30天期限，须交出加密钱包以换取释放**: 据 Livecoins 报道，巴西里约热内卢联邦法院已给予 Glaidson Acácio dos Santos（即「比特币法老」）的委内瑞拉籍妻子 Mirelis Yoseline Diaz Zerpa 30 天期限，要求其交出尚未被司法冻结的加密钱包私钥和助记词。其预防性羁押的解除，以提交并经由法院全面核验这些访问数据为前提。 该传票由联邦法官 Rosá
+- **[web3] 比特币矿池 Luxor 上线 Stratum V2 协议，以防范算力劫持攻击**: 比特币挖矿服务商 Luxor 宣布，其矿池 Luxor Pool、矿机固件 LuxOS 及矿机管理平台 Commander 已支持 Stratum V2 协议，通过加密通信和矿池身份验证防范算力劫持攻击。此前，11 月 20 日发生的四起网络路由劫持攻击最高劫持算力达 1.9 EH/s，约占当时比特币全网算力的 0.2%。Luxor 称，其矿池未受到上述攻击
 - **[web3] 开发者发现 Solana 抗量子测试网存在资源计费缺陷，并提出修复方案**: Solana 生态开发者 nyk 表示，在抗量子测试网 Edgenet 的 Agave 5.0.0-alpha.2 版本中，攻击者理论上仅需花费 0.041 SOL，即可使单个区块约 86.9% 的计算容量无法得到利用。问题在于抗量子签名方案 ML-DSA-44 占用的数据空间远超现有 Ed25519 签名，但两者目前采用相同的签名收费及计算资源计量标准。n
-- **[web3] 巴西法院要求“比特币法老”妻子 30 日内交出加密钱包私钥，作为获释条件**: 据 Livecoins 报道，里约热内卢联邦法院要求巴西“比特币法老”Glaidson Acácio dos Santos 的妻子 Mirelis Zerpa 自 12 月 17 日起 30 日内，提交所有尚未被司法冻结的加密货币钱包私钥及助记词。法院将在核实全部信息后，将其审前羁押变更为其他司法强制措施。此前，两人被指通过旗下 GAS Consultori
-- **[web3] 法国兴业银行将欧元稳定币 EURCV 纳入集团资金结算**: 法国兴业银行已将旗下数字资产子公司 SG-FORGE 发行的欧元稳定币 EUR CoinVertible（EURCV）整合至集团财资管理业务，用于集团内部资金流动的结算。该集团还将使用 SG-FORGE 的 Cash-to-Stable 服务，实现欧元与 EURCV 的 7×24 小时即时兑换。EURCV 符合欧盟 MiCA 法规。另据 CoinMarket
-- **[ai] 日本半导体基地扩张遇「承载瓶颈」：美光广岛招聘减半，台积电熊本二厂推迟**: 据韩媒报道，借助日本政府补贴加速晶圆厂扩建的当地半导体基地，正因住房、交通和人力承载能力逼近极限，从「规模扩张」转向「调整扩张速度」。 据悉，美光日本广岛晶圆厂已将每年招聘 500 人以上的补充规模实际缩减至约一半。美光日本社长野坂耕太表示，计划到 2030 年招聘约 1000 人，其中包括 2027 年春季约 300 名新员工。目前该厂约有 3500 人工
-- **[web3] Yuga Labs副总裁：Black Check合约疑遭漏洞利用，建议勿持有BLKCHK**: Yuga Labs 区块链副总裁 Quit 在社交媒体上发文表示，Black Check 合约疑似遭漏洞利用，目前已有两方利用该漏洞。用户可将 Checks 系列 NFT 存入该合约，换取代币 BLKCHK。 Quit 表示，攻击者利用漏洞重复计算 NFT 价值，铸造出约 4 倍于实际价值的 BLKCHK，并在 Uniswap v4 资金池中卖出。在其分析的
-- **[ai] 高盛：AI对对冲基金管理或并无帮助，更多普及源于竞争焦虑**: 高盛谈及对冲基金行业内的 AI 使用时表示：「目前，很少有基金管理人能够具体指出，生成式 AI 的使用帮助带来了回报的提升。此外，我们与基金管理人的交流反映出一种普遍的竞争焦虑：许多公司认为，同行已经实现了远比客观情况更为复杂成熟的 AI 应用，或者远比它们自身已经达到的水平更为先进。」。
+- Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
 ## 3. 独立开发者自研应用生态 (Independent Utility Ecosystem)
