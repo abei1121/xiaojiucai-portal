@@ -17,12 +17,12 @@
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
 ## 2. 最新实时快讯速览 (2026-12-20 Live Stream Snapshot)
-- **[macro] 澳大利亚最大的未开发天然气资源面临融资短缺**: Woodside延长北西海湾项目至2070年，可加工第三方天然气；环保人士担忧对澳大利亚气候目标的影响。
-- **[web3] CryptoQuant创始人：将在2月前逐步建立长期仓位，比特币需要等待宏观底部出现**: CryptoQuant 创始人 Ki Young Ju 发文表示，比特币可能需要等待宏观底部出现。过去六个月标普 500 指数有 55% 的交易日收跌，1950 年以来此前 15 次出现类似情况时，股市随后都进一步下跌，见底的中位时间约为 10 周。 Ki Young Ju 表示不必急于入场，自己会在 2 月前逐步建立长期仓位。
-- **[ai] 安盛（Axa）CEO托马斯·布布勒访谈：AI对保险业影响及为何中国模型或不可避免**: （李·哈里斯/金融时报）
-- **[web3] 《KAST：从一张卡开始的 Neobank 成长路径》**: （作者 Will 阿望） KAST 以稳定币消费卡起步，快速扩展至企业账户、团队卡、本地收付等；以“卡→转账/账户/储蓄”构建持续关系，争取以多元化收入覆盖前期投入。稳币驱动跨境支付与美元余额留存，未来通过财富管理、信贷等扩张，需本地牌照与合规、后台多本地接入以实现全球 Neobank。
-- **[web3] 比特币核心开发者：量子升级原「密码敏捷性」方案被简化，Waystone仅提供可选迁移**: 比特币核心开发者 Matt Corallo 发文谈及比特币后量子升级的历史与现状。他指出，过去几年开发者提出过 P2MR、P2TRv2、tripwire 等方案，核心目标不是立刻移除 secp256k1，而是实现「密码敏捷性」：让输出可包含多种密码方案的公钥，并在某种算法被判定不安全时迁移，同时设法禁用旧算法以避免资金被盗。但后量子方案在密钥派生、签名体积和
-- **[web3] Lightning Labs敦促节点运营者升级至LND v0.22-beta，旧版本将不再获得安全补丁**: Lightning Labs 敦促节点运营者升级至 LND v0.22-beta。该版本包含关键安全修复，目前是唯一受支持的 LND 版本。0.21 和 0.20 版本将不再获得更新，包括安全补丁。 LND 节点现在可以选择通过可重复使用的 BOLT 12 offers 接收付款，商户因此可以发布一个二维码，而不必为每位顾客生成新的付款请求。LND 可以通过
+- **[web3] 开发者发现 Solana 抗量子测试网存在资源计费缺陷，并提出修复方案**: Solana 生态开发者 nyk 表示，在抗量子测试网 Edgenet 的 Agave 5.0.0-alpha.2 版本中，攻击者理论上仅需花费 0.041 SOL，即可使单个区块约 86.9% 的计算容量无法得到利用。问题在于抗量子签名方案 ML-DSA-44 占用的数据空间远超现有 Ed25519 签名，但两者目前采用相同的签名收费及计算资源计量标准。n
+- **[web3] 巴西法院要求“比特币法老”妻子 30 日内交出加密钱包私钥，作为获释条件**: 据 Livecoins 报道，里约热内卢联邦法院要求巴西“比特币法老”Glaidson Acácio dos Santos 的妻子 Mirelis Zerpa 自 12 月 17 日起 30 日内，提交所有尚未被司法冻结的加密货币钱包私钥及助记词。法院将在核实全部信息后，将其审前羁押变更为其他司法强制措施。此前，两人被指通过旗下 GAS Consultori
+- **[web3] 法国兴业银行将欧元稳定币 EURCV 纳入集团资金结算**: 法国兴业银行已将旗下数字资产子公司 SG-FORGE 发行的欧元稳定币 EUR CoinVertible（EURCV）整合至集团财资管理业务，用于集团内部资金流动的结算。该集团还将使用 SG-FORGE 的 Cash-to-Stable 服务，实现欧元与 EURCV 的 7×24 小时即时兑换。EURCV 符合欧盟 MiCA 法规。另据 CoinMarket
+- **[ai] 日本半导体基地扩张遇「承载瓶颈」：美光广岛招聘减半，台积电熊本二厂推迟**: 据韩媒报道，借助日本政府补贴加速晶圆厂扩建的当地半导体基地，正因住房、交通和人力承载能力逼近极限，从「规模扩张」转向「调整扩张速度」。 据悉，美光日本广岛晶圆厂已将每年招聘 500 人以上的补充规模实际缩减至约一半。美光日本社长野坂耕太表示，计划到 2030 年招聘约 1000 人，其中包括 2027 年春季约 300 名新员工。目前该厂约有 3500 人工
+- **[web3] Yuga Labs副总裁：Black Check合约疑遭漏洞利用，建议勿持有BLKCHK**: Yuga Labs 区块链副总裁 Quit 在社交媒体上发文表示，Black Check 合约疑似遭漏洞利用，目前已有两方利用该漏洞。用户可将 Checks 系列 NFT 存入该合约，换取代币 BLKCHK。 Quit 表示，攻击者利用漏洞重复计算 NFT 价值，铸造出约 4 倍于实际价值的 BLKCHK，并在 Uniswap v4 资金池中卖出。在其分析的
+- **[ai] 高盛：AI对对冲基金管理或并无帮助，更多普及源于竞争焦虑**: 高盛谈及对冲基金行业内的 AI 使用时表示：「目前，很少有基金管理人能够具体指出，生成式 AI 的使用帮助带来了回报的提升。此外，我们与基金管理人的交流反映出一种普遍的竞争焦虑：许多公司认为，同行已经实现了远比客观情况更为复杂成熟的 AI 应用，或者远比它们自身已经达到的水平更为先进。」。
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
 ## 3. 独立开发者自研应用生态 (Independent Utility Ecosystem)
