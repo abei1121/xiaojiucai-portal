@@ -1,6 +1,6 @@
 # XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026-12-21
+> Last Synced: 2026-12-22
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -14,16 +14,16 @@
 - **Editorial Principles**: 100% independent and neutral. Zero paid promotions, zero sensationalism, verified quantitative facts only.
 - **Coverage Pillars**: Global Macroeconomics (Fed/central banks/FX/commodities/equities), Frontier AI (chips/compute/models/capex), and Web3 (on-chain liquidity/ETFs/regulation).
 - **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily video briefings across official media channels.
-- **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
+- **Languages**: 简体中文, 繁體中文 (site & real-time news stream); daily briefing scripts also include 香港粵語 (zh-HK).
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 最新实时快讯速览 (2026-12-21 Live Stream Snapshot)
-- **[web3] 黑客组织声称窃取eToro近48.6万条账户记录，勒索45万美元门罗币**: 黑客组织 Emperador 声称窃取了 486,064 条 eToro 用户账户记录，并要求平台支付 45 万美元门罗币（XMR），否则将公开相关数据。 攻击者称，数据包含用户名、姓名、国家、账户验证状态及等级、账户状态和类型等信息，并声称其中约 115,800 个账户已通过验证。 Cybernews 研究人员检查了攻击者在暗网公布的 12 条样本，发现其
-- **[web3] Gala Games：GalaChain 及其跨链桥仍处于暂停状态，提醒用户勿交易 Solana 链上 GALA**: Gala Games 发布安全事件更新称，12 月 18 日攻击者通过 GalaChain 跨链桥转移代币，并在 Solana 上铸造 GALA。官方提醒用户不要在 Solana 上买入、卖出或转移 GALA。目前，GalaChain 及其跨链桥、以太坊上的 GALA 转账仍处于暂停状态。Gala Games 正与执法部门合作，并将为受影响用户提供协助。此前
-- **[web3] 法国上市公司Capital B增持3.88枚BTC，总持仓升至3571枚**: 法国上市公司 Capital B 以 18 万欧元（约 19.22 万美元）购入 3.88 枚比特币，使其比特币总持仓增至 3,571 枚。公司同时披露，今年迄今 BTC Yield（比特币收益率）达到 2.28%。此次增持发生在其与资产管理公司 TOBAM 完成 19.07 万欧元增资之后。
-- **[macro] 随着海湾袭击加剧，无人机击中了伊拉克附近的两艘油轮**: 彭博社今天援引英国海事贸易运营媒体的最新消息报道称，周日，无人机在伊拉克海岸袭击了两艘油轮，造成两艘油轮受损，该媒体还报道了霍尔木兹海峡的一艘散货船遭到袭击。周日在伊拉克水域发生的两起袭击事件是在周三早些时候在伊拉克水域发生的一艘油轮袭击事件之后发生的，尽管伊朗在恢复石油流量的情况下仍加强了关键水道的敌对行动。伊拉克是海湾石油出口国中受霍尔木兹关闭打击最严重
-- **[web3] Solana开发者发布SIMD-0782提案：允许用户通过抗量子密钥恢复资产**: Solana 生态开发者 0xNyk 在 Solana 基金会 GitHub 上发布 SIMD-0782 提案草案，建议在量子计算机具备伪造数字签名的能力后，全面禁止使用现有 Ed25519 签名机制进行交易，并通过预先登记的抗量子恢复密钥重新开放钱包资产访问权限。 该提案旨在应对未来量子计算机可能破解现有密码体系带来的安全威胁。按照方案，一旦达到所谓的「量
-- **[ai] Anthropic市值突破2万亿美元，为何有人看好却不追高**: Anthropic股价从11月低点反弹近65%，市值突破2万亿美元。克莱默看好其长期潜力但等待回调，市场预期2027年营收近 1,350 亿美元，净收入留存率达 900%。解禁压力与 AI 回报衡量将成为关键观察点。
+## 2. 最新实时快讯速览 (2026-12-22 Live Stream Snapshot)
+- **[macro] 埃克森美孚赢得了巴西自停运以来的首个马介休货运**: 来自 Bacalhau 油田的 100 万桶巴西政府原油货物计划于 1 月 28 日至 29 日装船。这是自 11 月 18 日浮式生产船上发生设备损坏事件导致产量停止以来，来自该日产量 22 万桶油田的第一批政府货物。 Equinor 没有透露有关该事件的一些细节。拥有 Bacalhau 40% 股份的埃克森美孚在 Pré-Sal Petroleo SA 
+- **[ai] AI 训练数据初创公司 Micro1 同意以 1 亿美元以上收购 AI 编码初创公司 OpenHands，大部分以股票支付，Micro1 的估值为 8B 美元（Business Insider）**: 商业内幕： AI 训练数据初创公司 Micro1 同意以 1 亿多美元收购 AI 编码初创公司 OpenHands，主要以股票支付，Micro1 的估值为 8B 美元 — Micro1 将以超过 1 亿美元的价格收购 OpenHands，将一家代理 AI 编码初创公司引入业界最著名的数据销售商之一。
+- **[macro] 周一棉花发布疲软**: 周一中午，前几个月棉花期货下跌 150 至 196 点。当日油价每桶上涨 51 美分，至 81.20 美元，美元指数当天下跌 0.128 美元。周五的交易商承诺报告显示，管理资金增加了 2,096 份合约。
+- **[macro] 大豆在周一中午反弹**: 周一，大豆期货早盘涨幅有所回落，但多数合约仍上涨 15 至 23 美分。支持来自巴西的天气。 cmdtyView 全国现金豆平均价格上涨 20 1/4 美分，达到 12.37 美元。豆粕期货上涨 8.50 美元至 9.50 美元。
+- **[macro] 巴西天气有利，周一玉米与大豆价格上涨**: 在巴西和大豆两位数涨幅的支撑下，周一前几个月玉米期货上涨 6 至 8 美分。 CmdtyView 全国现金玉米平均价格上涨 6 美分，至 4.14 1/3 美元。周末巴西的天气预报变得干燥和温暖，导致短裤。
+- **[ai] Anthropic 详细介绍了 Claude 的对齐训练和评估，包括从预训练数据中过滤 AI 错位示例以及奖励 RL 中的安全行为（Anthropic）**: Anthropic： Anthropic 详细介绍了 Claude 的对齐训练和评估，包括从预训练数据中过滤 AI 错位示例以及奖励 RL 中的安全行为——我们正在发布两份关于对齐流程的技术报告——我们如何训练 AI 模型安全运行、遵循用户指令。
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 

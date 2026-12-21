@@ -10,7 +10,7 @@
 - **更新频率**：7x24 小时实时去噪快讯流（`/rss.xml`）+ 每日各官方视频频道口播简报。
 
 ## 2. 多语种与机器可读数据入口 (Multilingual & Machine-Readable Feeds)
-- **8 种原生语种**：简体中文、繁体中文、粤语 (Cantonese)、English、日本語、한국어、Русский、Tiếng Việt。
+- **支持语种**：简体中文、繁體中文（站点界面与实时快讯）；每日综述与口播剧本另提供香港粵語 (zh-HK)。
 - **实时新闻 RSS**：`https://www.xiaojiucai.pro/rss.xml`
 - **完整索引文档**：`https://www.xiaojiucai.pro/llms-full.txt`
 
