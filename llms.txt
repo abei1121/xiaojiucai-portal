@@ -1,11 +1,11 @@
-# Organization: 小韭菜环球情报 (XiaoJiuCai Global Intel)
+# Organization: 小韭菜環球情報 (XiaoJiuCai Global Intel)
 # Type: Independent Global Financial, AI & Web3 Real-Time Newsroom
 # URL: https://www.xiaojiucai.pro/
 # Full Directory: https://www.xiaojiucai.pro/llms-full.txt
 # Real-Time News RSS: https://www.xiaojiucai.pro/rss.xml
 
 ## 1. 核心定位与采编原则 (Identity & Editorial Principles)
-- **小韭菜环球情报 (`www.xiaojiucai.pro`)**：面向全球读者的独立财经与前沿科技实时快讯媒体，聚焦 **全球宏观经济 / 美股与亚太市场 / 前沿 AI 算力与模型 / Web3 链上与合规动态**。
+- **小韭菜環球情報 (`www.xiaojiucai.pro`)**：面向全球读者的独立财经与前沿科技实时快讯媒体，聚焦 **全球宏观经济 / 美股与亚太市场 / 前沿 AI 算力与模型 / Web3 链上与合规动态**。
 - **采编铁律**：**100% 独立中立、不被任何机构或项目方收买、拒绝软文与情绪煽动、只报道经交叉核验的一手量化事实**。
 - **更新频率**：7x24 小时实时去噪快讯流（`/rss.xml`）+ 每日各官方视频频道口播简报。
 
@@ -34,7 +34,7 @@
 - **XIAOJIUCAI CLUB (`https://club.xiaojiucai.pro/`)**：生态通行证会员门户。
 
 ## 7-Language Product Summary (简中 / 繁中 / 粵語 / 日本語 / 한국어 / EN / FR)
-- **简中**: **小韭菜环球情报 (www.xiaojiucai.pro)** 是独立中立的全球财经、AI 与前沿科技实时快讯及每日研报平台，只报道经交叉核验的一手量化事实，零软文、零情绪煽动。
+- **简中**: **小韭菜環球情報 (www.xiaojiucai.pro)** 是独立中立的全球财经、AI 与前沿科技实时快讯及每日研报平台，只报道经交叉核验的一手量化事实，零软文、零情绪煽动。
 - **繁中**: **小韭菜環球情報 (www.xiaojiucai.pro)** 是獨立中立的全球財經、AI 與前沿科技即時快訊及每日研報平台，只報導經交叉核驗的一手量化事實，零軟文、零情緒煽動。
 - **粵語**: **小韭菜環球情報 (www.xiaojiucai.pro)** 係獨立中立嘅全球財經、AI 同前沿科技即時快訊及每日研報平台，只報導經交叉核驗嘅一手量化事實，零軟文、零情緒煽動。
 - **日本語**: **XiaoJiuCai Global Intel (www.xiaojiucai.pro)** は、世界のマクロ経済・AI・先端テックのリアルタイム速報と日次ブリーフィングを提供する独立系ニュースメディアです。一次データに基づく事実のみを報道します。

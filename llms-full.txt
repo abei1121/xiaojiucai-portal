@@ -1,4 +1,4 @@
-# XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
+# XIAOJIUCAI.PRO (小韭菜環球情報 · 全球财经与科技实时快讯站) - Full Directory
 
 > Last Synced: 2026-12-22
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
@@ -18,12 +18,12 @@
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
 ## 2. 最新实时快讯速览 (2026-12-22 Live Stream Snapshot)
+- **[macro] 由于供应短缺，中亚面临冬季燃料危机**: 随着冬季的到来，中亚国家正在努力应对燃料短缺的问题。吉尔吉斯斯坦、塔吉克斯坦和乌兹别克斯坦最近几天都采取了紧急措施，以解决正在酝酿的供应危机。在比什凯克，部长内阁主席阿德尔贝克·卡西马利耶夫宣布，国家补贴将扩大到AI-92级汽油、柴油和液化气。 Kasymaliev 在 12 月 16 日的议会会议上对议员们表示，需要补贴来控制通货膨胀。 “如果没有补贴，价
+- **[ai] 在给员工的年终说明中，黄仁勋承诺进行更严格的监督，并表示“我们将与政策制定者合作，保持人工智能的开放和安全”**: 特里普·米克尔/纽约时报： 在给员工的年终说明中，黄仁勋承诺进行更严格的监督，并表示“我们将与政策制定者合作，保持人工智能的开放和安全”——在年终说明中，黄仁勋承诺在涉及中国情报的丑闻发生后进行更严格的监督，并敦促员工保持在人工智能领域的领先地位。
 - **[macro] 埃克森美孚赢得了巴西自停运以来的首个马介休货运**: 来自 Bacalhau 油田的 100 万桶巴西政府原油货物计划于 1 月 28 日至 29 日装船。这是自 11 月 18 日浮式生产船上发生设备损坏事件导致产量停止以来，来自该日产量 22 万桶油田的第一批政府货物。 Equinor 没有透露有关该事件的一些细节。拥有 Bacalhau 40% 股份的埃克森美孚在 Pré-Sal Petroleo SA 
 - **[ai] AI 训练数据初创公司 Micro1 同意以 1 亿美元以上收购 AI 编码初创公司 OpenHands，大部分以股票支付，Micro1 的估值为 8B 美元（Business Insider）**: 商业内幕： AI 训练数据初创公司 Micro1 同意以 1 亿多美元收购 AI 编码初创公司 OpenHands，主要以股票支付，Micro1 的估值为 8B 美元 — Micro1 将以超过 1 亿美元的价格收购 OpenHands，将一家代理 AI 编码初创公司引入业界最著名的数据销售商之一。
 - **[macro] 周一棉花发布疲软**: 周一中午，前几个月棉花期货下跌 150 至 196 点。当日油价每桶上涨 51 美分，至 81.20 美元，美元指数当天下跌 0.128 美元。周五的交易商承诺报告显示，管理资金增加了 2,096 份合约。
 - **[macro] 大豆在周一中午反弹**: 周一，大豆期货早盘涨幅有所回落，但多数合约仍上涨 15 至 23 美分。支持来自巴西的天气。 cmdtyView 全国现金豆平均价格上涨 20 1/4 美分，达到 12.37 美元。豆粕期货上涨 8.50 美元至 9.50 美元。
-- **[macro] 巴西天气有利，周一玉米与大豆价格上涨**: 在巴西和大豆两位数涨幅的支撑下，周一前几个月玉米期货上涨 6 至 8 美分。 CmdtyView 全国现金玉米平均价格上涨 6 美分，至 4.14 1/3 美元。周末巴西的天气预报变得干燥和温暖，导致短裤。
-- **[ai] Anthropic 详细介绍了 Claude 的对齐训练和评估，包括从预训练数据中过滤 AI 错位示例以及奖励 RL 中的安全行为（Anthropic）**: Anthropic： Anthropic 详细介绍了 Claude 的对齐训练和评估，包括从预训练数据中过滤 AI 错位示例以及奖励 RL 中的安全行为——我们正在发布两份关于对齐流程的技术报告——我们如何训练 AI 模型安全运行、遵循用户指令。
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
