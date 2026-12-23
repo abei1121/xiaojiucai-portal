@@ -18,12 +18,12 @@
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
 ## 2. 最新实时快讯速览 (2026-12-23 Live Stream Snapshot)
-- **[web3] PolyBeats发布《Polymarket2026年度数据报告》**: 由 PolyBeats 发布的加密行业年度报告—— 《Polymarket 2026 年度数据报告》 现已正式在 BlockBeats 官网上线，报告基于 Polymarket 链上交易数据统计，从全年市场、账户与链上资金流中，精准剖析平台运营数据、用户盈亏大数据，以及个别「百战百胜」的账户数据。 同时，报告也追踪了多类值得回看的账户与事件：疑似提前掌握信息
-- **[web3] 星展银行 24 小时内向 OKX、GSR 和 Amber Group 转移 469 万美元加密资产**: 新加坡星展银行（DBS）在 24 小时内转移了价值 469 万美元的加密资产。其中，该银行于 1 个多小时前向 OKX 存入 1900 枚 ETH，价值 289 万美元。此前还向 GSR 转移了 540 枚 ETH，价值 79.17 万美元，并向 Amber Group 转移了 100 万枚 USDC。
-- **[web3] 比特币开发者：若secp256k1未面临破解风险，倾向于暂不进行软分叉**: 比特币开发者 Antoine Poinsot 发文表示，其与部分后量子升级倡导者的观点实际上比外界想象的更接近，核心分歧在于对 secp256k1 是否已经或即将被破解的风险评估，Waystone 的方案是基于 secp256k1 已被破解的情景制定的；若不存在这一风险，更倾向于首先不进行任何软分叉，之后再考虑通过 P2TRv2 引入 SHRINCS，以应对
-- **[web3] Treasure 计划明年 3 月上线 AI 节点网络，质押节点将获 USDC 及 MAGIC 收益**: 由链游转向 AI 游戏与代理基础设施的 Treasure 宣布，旗下 Treasure Network 计划于 2027 年 3 月上线，节点将从部署于该网络的 AI 去中心化应用中获得 USDC 和 MAGIC 收益。其中，旗下 AI 辅助游戏开发平台 Kazam 将向 MAGIC 质押节点分配 USDC 收入。官方补充，节点需质押 20 万枚 MAGIC
-- **[web3] Zcash社区提出1月12日软分叉暂停Sapling提现，直至后量子恢复上线**: 据 Zcash 社区论坛，多个 Zcash 生态组织联合提出一项协调软分叉提案，计划于 2027 年 1 月 12 日暂时暂停 Sapling 提现，直至量子恢复（Quantum Recovery）电路上线。提案方包括 Valargroup、Zcash 基金会、Shielded Labs、ZODL、Cypherpunk、Zec Block 等。 提案称，Sa
-- **[macro] 今日白银图表：跌破 40 美元也可能给黄金带来麻烦**: 你听到我听到的了吗？ 圣诞节前夕，白银市场发出了一些警告，我认为黄金交易者也应该密切关注。 过去几个月，白银卖家基本上控制住了局面，每一次复苏的尝试都让位于另一次下跌。看看周线图，我们现在再次接近一个相当关键的时刻。 事实证明，40 美元大关是一个关键战场，尤其是 200 周移动平均线（蓝线）也在该区域附近发挥作用。买家已经表现出了一些捍卫该区域的兴趣，但随
+- **[web3] Bithumb 两家关联公司违反披露义务，被韩国公平交易委员会罚款**: 据 Digital Asset 报道，韩国公平交易委员会 12 月 23 日公布 2026 年大型企业集团信息披露检查结果，加密交易所 Bithumb 的两家关联公司因违反披露义务，合计被罚款约 3260 美元（436 万韩元）。其中，Bithumb Holdings 因虚假披露高管及董事会等运营情况，被罚款约 1525 美元（204 万韩元）；Bithum
+- **[web3] Arthur Hayes 两小时内累计买入 16,548 枚 VVV，价值约 48.7 万美元**: Arthur Hayes 在过去 2 小时内从 Flowdesk 和 Bybit 累计买入 16,548 枚 VVV，价值约 48.7 万美元。其钱包目前持有总价值约 2305 万美元的资产，包括约 1294 万美元的 ETH（含质押 ETH）、约 499 万美元的 HYPE、约 217 万美元的 UNI、约 185 万美元的 ENA 和约 49.2 万美元
+- **[ai] 分析：随着投资者押注人工智能药物发现热潮，全球 115 家生命科学设备制造商的市值从 4 月初到 12 月中旬增加了约 $270B**: 金融时报： 分析：随着投资者押注人工智能药物发现热潮，全球 115 家生命科学设备制造商的市值从 4 月初到 12 月中旬增加了约 2700 亿美元——根据《金融时报》分析，基因测序仪、烧杯和试管制造商到 2026 年的市场估值将增加 2700 亿美元。
+- **[ai] 管安全的和管ChatGPT的谈恋爱？OpenAI由Mark Chen重新直管安全，原分管高管与Tibo恋情遭质疑**: OpenAI 近期调整安全条线汇报关系，撤回了今年夏天将安全团队划归研究副总裁 Mia Glaese 的安排。安全负责人 Saachi Jain 改为直接向首席研究官 Mark Chen 汇报，由后者重新直管安全团队。Mia Glaese 仍向 Mark Chen 汇报，继续掌管模型对齐和后训练团队。 今年 7 月 Mia Glaese 刚分管安全，几天后 
+- **[web3] 加密资产理财平台 BASIS 官网无法访问，多名推广者致歉并成也遭受损失**: 据 NADA NEWS 报道，截至 12 月 23 日，加密资产理财平台 BASIS 官网已无法正常访问，其官方 X 账号显示不存在，官方文档也无法访问。多名曾在日本推广该服务的人士发文致歉，其中部分表示自己也存入了资金并遭受损失。BASIS 此前宣称，通过交易所间价差套利获取收益并向用户分配，曾为 ETH、SOL 等资产标示超过 80% 的年化收益率，同时
+- **[web3] Robinhood Chain 12 月 21 日净流入约 2980 万美元，为近三个月较大单日流入之一**: 据 State of Blocks 创始人 that1618guy 发布的数据看板，Robinhood Chain 于 12 月 21 日录得约 2980 万美元资金净流入，为过去三个月较大的单日净流入之一。其中，稳定币净流入约 2960 万美元，ETH 净流入约 14.8 万美元。该看板按每日流入链上的稳定币及 ETH 金额减去流出金额计算净流入。
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
