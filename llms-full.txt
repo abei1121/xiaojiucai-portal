@@ -18,12 +18,12 @@
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
 ## 2. 最新实时快讯速览 (2026-12-23 Live Stream Snapshot)
+- **[web3] PolyBeats发布《Polymarket2026年度数据报告》**: 由 PolyBeats 发布的加密行业年度报告—— 《Polymarket 2026 年度数据报告》 现已正式在 BlockBeats 官网上线，报告基于 Polymarket 链上交易数据统计，从全年市场、账户与链上资金流中，精准剖析平台运营数据、用户盈亏大数据，以及个别「百战百胜」的账户数据。 同时，报告也追踪了多类值得回看的账户与事件：疑似提前掌握信息
+- **[web3] 星展银行 24 小时内向 OKX、GSR 和 Amber Group 转移 469 万美元加密资产**: 新加坡星展银行（DBS）在 24 小时内转移了价值 469 万美元的加密资产。其中，该银行于 1 个多小时前向 OKX 存入 1900 枚 ETH，价值 289 万美元。此前还向 GSR 转移了 540 枚 ETH，价值 79.17 万美元，并向 Amber Group 转移了 100 万枚 USDC。
 - **[web3] 比特币开发者：若secp256k1未面临破解风险，倾向于暂不进行软分叉**: 比特币开发者 Antoine Poinsot 发文表示，其与部分后量子升级倡导者的观点实际上比外界想象的更接近，核心分歧在于对 secp256k1 是否已经或即将被破解的风险评估，Waystone 的方案是基于 secp256k1 已被破解的情景制定的；若不存在这一风险，更倾向于首先不进行任何软分叉，之后再考虑通过 P2TRv2 引入 SHRINCS，以应对
 - **[web3] Treasure 计划明年 3 月上线 AI 节点网络，质押节点将获 USDC 及 MAGIC 收益**: 由链游转向 AI 游戏与代理基础设施的 Treasure 宣布，旗下 Treasure Network 计划于 2027 年 3 月上线，节点将从部署于该网络的 AI 去中心化应用中获得 USDC 和 MAGIC 收益。其中，旗下 AI 辅助游戏开发平台 Kazam 将向 MAGIC 质押节点分配 USDC 收入。官方补充，节点需质押 20 万枚 MAGIC
 - **[web3] Zcash社区提出1月12日软分叉暂停Sapling提现，直至后量子恢复上线**: 据 Zcash 社区论坛，多个 Zcash 生态组织联合提出一项协调软分叉提案，计划于 2027 年 1 月 12 日暂时暂停 Sapling 提现，直至量子恢复（Quantum Recovery）电路上线。提案方包括 Valargroup、Zcash 基金会、Shielded Labs、ZODL、Cypherpunk、Zec Block 等。 提案称，Sa
 - **[macro] 今日白银图表：跌破 40 美元也可能给黄金带来麻烦**: 你听到我听到的了吗？ 圣诞节前夕，白银市场发出了一些警告，我认为黄金交易者也应该密切关注。 过去几个月，白银卖家基本上控制住了局面，每一次复苏的尝试都让位于另一次下跌。看看周线图，我们现在再次接近一个相当关键的时刻。 事实证明，40 美元大关是一个关键战场，尤其是 200 周移动平均线（蓝线）也在该区域附近发挥作用。买家已经表现出了一些捍卫该区域的兴趣，但随
-- **[ai] 研究人员详细介绍了一项使用 8,000 多种恶意 AI 编码技能来提供 Windows 信息窃取程序的活动，其中一些技能被推到了 Skills.sh 的“热门”列表的顶部（JFrog 安全研究）**: JFrog 安全研究： 研究人员详细介绍了一项使用 8,000 多种恶意 AI 编码技能来提供 Windows 信息窃取程序的活动，其中一些被推到了 Skills.sh 的“热门”列表的顶部 - 编码代理的技能易于安装且易于信任。 你添加一个，代理就会读取它的 Markdown 并运行 Markdown 所说的任何内容。
-- **[macro] 特朗普表示不会立即打击伊朗，油价下跌**: 在特朗普总统表示没有立即恢复对伊朗打击的计划后，今天油价走低。截至撰写本文时，布伦特原油的交易价格为每桶 92.95 美元，西德克萨斯中质原油的交易价格为每桶 83.73 美元，均低于周二收盘价，但高于本周初的价格，因为油轮袭击仍在继续，影响了中东石油流出的速度。特朗普总统在与以色列新总理加迪·艾森科特会面后谈到了伊朗，称美国和以色列。
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
