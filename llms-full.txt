@@ -1,6 +1,6 @@
-# XIAOJIUCAI.PRO (小韭菜環球情報 · 全球财经与科技实时快讯站) - Full Directory
+# XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026-12-23
+> Last Synced: 2026.12.23
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -13,17 +13,11 @@
 ## 1. 环球情报实时新闻中枢 (Global Financial & Tech Newsroom)
 - **Editorial Principles**: 100% independent and neutral. Zero paid promotions, zero sensationalism, verified quantitative facts only.
 - **Coverage Pillars**: Global Macroeconomics (Fed/central banks/FX/commodities/equities), Frontier AI (chips/compute/models/capex), and Web3 (on-chain liquidity/ETFs/regulation).
-- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily video briefings across official media channels.
-- **Languages**: 简体中文, 繁體中文 (site & real-time news stream); daily briefing scripts also include 香港粵語 (zh-HK).
-- **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
+- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily 09:05 HKT (UTC+8) structured deep briefing (`/daily-digest.md`).
+- **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
+- **Official Media Channels**: YouTube (`https://www.youtube.com/@Xiaojiucaipro`), X (`https://x.com/xiaojiucainiuma`), Threads (`https://www.threads.net/@xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Binance Square (`https://app.binance.com/uni-qr/cpro/web3chami`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 最新实时快讯速览 (2026-12-23 Live Stream Snapshot)
-- **[web3] Robinhood 公布抗量子升级计划，预计 2027 年底平台全部加密资产具备抗量子能力**: Robinhood Crypto 发文表示，计划于 2027 年第一季度末前加强 BTC、ETH 等依赖椭圆曲线数字签名算法（ECDSA）的平台托管资产的安全防护，包括将资产转移至尚未暴露公钥的地址，以降低量子计算及其他密码学攻击风险。Robinhood 强调，全面实现抗量子保护仍依赖各 Layer 1 区块链完成密码学升级，预计到 2027 年底平台全部资
-- **[ai] “Vibe hacking”让 GPT-6.2 Cyber 几乎无需人工帮助即可破解路由器的固件**: OpenAI 的新 GPT-6.2 网络模型可以在很少的人工指导下（有时甚至不需要可读的源代码）来查找并修复已编译软件和设备固件中的安全缺陷。它在 ExploitBench Plus 上的得分为 82.7%，远远领先于 Gemini Titanium 和 Mythos 5.2。目前，只有部分公司可以通过 OpenAI 扩展的 Daybreak 安全计划进行访
-- **[web3] 2026 年表现最佳的五只加密货币股票**: 尽管经历了残酷的加密货币冬天，但在数十亿美元的人工智能交易、另类加密货币投资以及传统比特币挖矿之外的新商业模式的推动下，几家加密货币相关公司在 2026 年取得了令人印象深刻的收益。
-- **[macro] 随着天然气从 3.00 美元双底反弹，原油突破下跌楔形**: 随着船舶袭击事件的蔓延，2 月份油价突破了下跌楔形，而天然气价格则反弹至 3.00 美元并重回 20 天。里面的关键级别。
-- **[web3] Coinbase Wallet 上线比特币量子风险防护功能，自动检测公钥已暴露的地址**: Coinbase 发文表示，Coinbase Wallet 已上线比特币量子风险防护功能，可自动检测曾发生支出交易且仍有余额的比特币地址，并引导用户将 BTC 转移至新的原生隔离见证（Native SegWit）地址，使公钥在首次支出前保持隐藏。Coinbase 强调，目前尚无公开证据表明量子计算机能够破解钱包所使用的密码学机制，该措施属于预防性保护，不能替
-- **[macro] 尼日利亚押注 25 亿美元将废气转化为出口产品**: 尼日利亚已批准一项耗资 25 亿美元的浮动液化天然气项目，该项目将允许该国出售原本会在其油田燃烧掉的天然气。尽管该国已探明天然气储量超过 200 万亿立方英尺，但仍是世界上最大的天然气燃烧国之一。然而，它的部分烹饪气体仍然依赖进口。国有尼日利亚国家石油公司 (NNPC)、UTM FLNG 和三角洲州政府周二就该国首个浮动液化天然气设施达成最终投资决定，该设施
+## 2. 今日全球核心情报速览 (2026.12.23 Live Briefing Snapshot)
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 

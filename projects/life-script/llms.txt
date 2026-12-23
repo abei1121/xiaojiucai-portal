@@ -1,7 +1,14 @@
 # Life Script (人生运势历 / 人生劇本萬年曆 / ライフスクリプト / 라이프 스크립트)
-> The moment you are born, you receive your Life Script — Authentic Zi Wei Dou Shu personal almanac for both masters & beginners, with one-click AI astrologer & cloud journal.
+> The moment you are born, you receive your Life Script — Authentic Zi Wei Dou Shu personal almanac for both masters & beginners, with 6-language dynamic UI, offline global true solar time calibration, one-click AI astrologer & cloud journal.
 > URL: https://obs.xiaojiucai.pro | Clients: iOS PWA, Android APK (`/download/LifeScript.apk`), Telegram Mini App (`@LifeScriptbot/app`), Browser Extension (`/download/LifeScript-Extension.zip`)
 > Ecosystem: https://www.xiaojiucai.pro | Lifetime Pass: https://club.xiaojiucai.pro | Wallet: https://vault.xiaojiucai.pro
+> Last Updated: 2026-12-20
+
+## Core Capabilities (Latest Production · CF `ceaa25ff`)
+- **6-Language Dynamic UI (zh-CN / zh-TW / zh-HK / EN / JA / KO)**: Full dynamic localization across navigation, bottom language picker drawer, daily fortune cards & detail modals, 30-second Creator Life Script quick summary, script tab bars/renderer/author view, lunar date picker, and error boundary—while keeping the underlying `iztro` Zi Wei Dou Shu calculation engine strictly locked to orthodox `zh-CN`.
+- **Global Offline True Solar Time & Historical DST Calibration**: Powered by offline `tz-lookup` IANA timezone database + `Intl.DateTimeFormat`, covering 1950–2050 global coordinates with Hong Kong/Macau/Taiwan DST separation, mainland China 1986–1991 DST table, and keyless overseas Esri map tiles.
+- **Unified AI Astrologer Prompt Export**: Export structured astrolabe + almanac context in 1 click to turn ChatGPT, Claude, Gemini, or Grok into a personal Zi Wei master (core rules and fact tree stay unified in `zh-CN` for maximum accuracy, with trailing instruction switching output language).
+- **4 Native Entry Points**: iOS PWA (`100dvh`), Android APK, Telegram Mini App, and Browser Extension.
 
 ## 5-Chapter Core Value (from Official Launch Experience · EN / 简中 / 繁中 / 日本語 / 한국어)
 - **EN**: Every person receives their own "Life Script" at birth—the chart is only the table of contents, while every choice remains in your hands. Life Script (`obs.xiaojiucai.pro`) delivers: (1) **Personal Almanac Powered by Authentic Zi Wei Dou Shu** (Qintian Four-Transformations flying stars, true solar time & DST calibration); (2) **Master-Grade Charting, Beginner-Friendly Plain Guides** (pro obsidian 12-palace chart + plain-language tutorials & Beginner View); (3) **One-Click AI Astrologer + Cloud Journal** (turn ChatGPT/Claude/Gemini/Grok into your personal Zi Wei master in 1 click, plus in-app Creator Life Script fact-tree analysis and cloud-synced daily verification notes); (4) **4 Native Entry Points**: iOS PWA, Android APK, Telegram Mini App, and Browser Extension.
