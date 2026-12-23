@@ -1,6 +1,6 @@
-# XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
+# XIAOJIUCAI.PRO (小韭菜環球情報 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026.12.23
+> Last Synced: 2026-12-23
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -13,11 +13,17 @@
 ## 1. 环球情报实时新闻中枢 (Global Financial & Tech Newsroom)
 - **Editorial Principles**: 100% independent and neutral. Zero paid promotions, zero sensationalism, verified quantitative facts only.
 - **Coverage Pillars**: Global Macroeconomics (Fed/central banks/FX/commodities/equities), Frontier AI (chips/compute/models/capex), and Web3 (on-chain liquidity/ETFs/regulation).
-- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily 09:05 HKT (UTC+8) structured deep briefing (`/daily-digest.md`).
-- **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
-- **Official Media Channels**: YouTube (`https://www.youtube.com/@Xiaojiucaipro`), X (`https://x.com/xiaojiucainiuma`), Threads (`https://www.threads.net/@xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Binance Square (`https://app.binance.com/uni-qr/cpro/web3chami`), Telegram (`https://t.me/xiaojiucaiclub`).
+- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily video briefings across official media channels.
+- **Languages**: 简体中文, 繁體中文 (site & real-time news stream); daily briefing scripts also include 香港粵語 (zh-HK).
+- **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 今日全球核心情报速览 (2026.12.23 Live Briefing Snapshot)
+## 2. 最新实时快讯速览 (2026-12-23 Live Stream Snapshot)
+- **[web3] 比特币开发者：若secp256k1未面临破解风险，倾向于暂不进行软分叉**: 比特币开发者 Antoine Poinsot 发文表示，其与部分后量子升级倡导者的观点实际上比外界想象的更接近，核心分歧在于对 secp256k1 是否已经或即将被破解的风险评估，Waystone 的方案是基于 secp256k1 已被破解的情景制定的；若不存在这一风险，更倾向于首先不进行任何软分叉，之后再考虑通过 P2TRv2 引入 SHRINCS，以应对
+- **[web3] Treasure 计划明年 3 月上线 AI 节点网络，质押节点将获 USDC 及 MAGIC 收益**: 由链游转向 AI 游戏与代理基础设施的 Treasure 宣布，旗下 Treasure Network 计划于 2027 年 3 月上线，节点将从部署于该网络的 AI 去中心化应用中获得 USDC 和 MAGIC 收益。其中，旗下 AI 辅助游戏开发平台 Kazam 将向 MAGIC 质押节点分配 USDC 收入。官方补充，节点需质押 20 万枚 MAGIC
+- **[web3] Zcash社区提出1月12日软分叉暂停Sapling提现，直至后量子恢复上线**: 据 Zcash 社区论坛，多个 Zcash 生态组织联合提出一项协调软分叉提案，计划于 2027 年 1 月 12 日暂时暂停 Sapling 提现，直至量子恢复（Quantum Recovery）电路上线。提案方包括 Valargroup、Zcash 基金会、Shielded Labs、ZODL、Cypherpunk、Zec Block 等。 提案称，Sa
+- **[macro] 今日白银图表：跌破 40 美元也可能给黄金带来麻烦**: 你听到我听到的了吗？ 圣诞节前夕，白银市场发出了一些警告，我认为黄金交易者也应该密切关注。 过去几个月，白银卖家基本上控制住了局面，每一次复苏的尝试都让位于另一次下跌。看看周线图，我们现在再次接近一个相当关键的时刻。 事实证明，40 美元大关是一个关键战场，尤其是 200 周移动平均线（蓝线）也在该区域附近发挥作用。买家已经表现出了一些捍卫该区域的兴趣，但随
+- **[ai] 研究人员详细介绍了一项使用 8,000 多种恶意 AI 编码技能来提供 Windows 信息窃取程序的活动，其中一些技能被推到了 Skills.sh 的“热门”列表的顶部（JFrog 安全研究）**: JFrog 安全研究： 研究人员详细介绍了一项使用 8,000 多种恶意 AI 编码技能来提供 Windows 信息窃取程序的活动，其中一些被推到了 Skills.sh 的“热门”列表的顶部 - 编码代理的技能易于安装且易于信任。 你添加一个，代理就会读取它的 Markdown 并运行 Markdown 所说的任何内容。
+- **[macro] 特朗普表示不会立即打击伊朗，油价下跌**: 在特朗普总统表示没有立即恢复对伊朗打击的计划后，今天油价走低。截至撰写本文时，布伦特原油的交易价格为每桶 92.95 美元，西德克萨斯中质原油的交易价格为每桶 83.73 美元，均低于周二收盘价，但高于本周初的价格，因为油轮袭击仍在继续，影响了中东石油流出的速度。特朗普总统在与以色列新总理加迪·艾森科特会面后谈到了伊朗，称美国和以色列。
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
