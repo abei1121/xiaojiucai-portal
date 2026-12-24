@@ -1,6 +1,6 @@
-# XIAOJIUCAI.PRO (小韭菜環球情報 · 全球财经与科技实时快讯站) - Full Directory
+# XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026-12-23
+> Last Synced: 2026.12.24
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -13,17 +13,11 @@
 ## 1. 环球情报实时新闻中枢 (Global Financial & Tech Newsroom)
 - **Editorial Principles**: 100% independent and neutral. Zero paid promotions, zero sensationalism, verified quantitative facts only.
 - **Coverage Pillars**: Global Macroeconomics (Fed/central banks/FX/commodities/equities), Frontier AI (chips/compute/models/capex), and Web3 (on-chain liquidity/ETFs/regulation).
-- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily video briefings across official media channels.
-- **Languages**: 简体中文, 繁體中文 (site & real-time news stream); daily briefing scripts also include 香港粵語 (zh-HK).
-- **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
+- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily 09:05 HKT (UTC+8) structured deep briefing (`/daily-digest.md`).
+- **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
+- **Official Media Channels**: YouTube (`https://www.youtube.com/@Xiaojiucaipro`), X (`https://x.com/xiaojiucainiuma`), Threads (`https://www.threads.net/@xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Binance Square (`https://app.binance.com/uni-qr/cpro/web3chami`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 最新实时快讯速览 (2026-12-23 Live Stream Snapshot)
-- **[web3] Bithumb 两家关联公司违反披露义务，被韩国公平交易委员会罚款**: 据 Digital Asset 报道，韩国公平交易委员会 12 月 23 日公布 2026 年大型企业集团信息披露检查结果，加密交易所 Bithumb 的两家关联公司因违反披露义务，合计被罚款约 3260 美元（436 万韩元）。其中，Bithumb Holdings 因虚假披露高管及董事会等运营情况，被罚款约 1525 美元（204 万韩元）；Bithum
-- **[web3] Arthur Hayes 两小时内累计买入 16,548 枚 VVV，价值约 48.7 万美元**: Arthur Hayes 在过去 2 小时内从 Flowdesk 和 Bybit 累计买入 16,548 枚 VVV，价值约 48.7 万美元。其钱包目前持有总价值约 2305 万美元的资产，包括约 1294 万美元的 ETH（含质押 ETH）、约 499 万美元的 HYPE、约 217 万美元的 UNI、约 185 万美元的 ENA 和约 49.2 万美元
-- **[ai] 分析：随着投资者押注人工智能药物发现热潮，全球 115 家生命科学设备制造商的市值从 4 月初到 12 月中旬增加了约 $270B**: 金融时报： 分析：随着投资者押注人工智能药物发现热潮，全球 115 家生命科学设备制造商的市值从 4 月初到 12 月中旬增加了约 2700 亿美元——根据《金融时报》分析，基因测序仪、烧杯和试管制造商到 2026 年的市场估值将增加 2700 亿美元。
-- **[ai] 管安全的和管ChatGPT的谈恋爱？OpenAI由Mark Chen重新直管安全，原分管高管与Tibo恋情遭质疑**: OpenAI 近期调整安全条线汇报关系，撤回了今年夏天将安全团队划归研究副总裁 Mia Glaese 的安排。安全负责人 Saachi Jain 改为直接向首席研究官 Mark Chen 汇报，由后者重新直管安全团队。Mia Glaese 仍向 Mark Chen 汇报，继续掌管模型对齐和后训练团队。 今年 7 月 Mia Glaese 刚分管安全，几天后 
-- **[web3] 加密资产理财平台 BASIS 官网无法访问，多名推广者致歉并成也遭受损失**: 据 NADA NEWS 报道，截至 12 月 23 日，加密资产理财平台 BASIS 官网已无法正常访问，其官方 X 账号显示不存在，官方文档也无法访问。多名曾在日本推广该服务的人士发文致歉，其中部分表示自己也存入了资金并遭受损失。BASIS 此前宣称，通过交易所间价差套利获取收益并向用户分配，曾为 ETH、SOL 等资产标示超过 80% 的年化收益率，同时
-- **[web3] Robinhood Chain 12 月 21 日净流入约 2980 万美元，为近三个月较大单日流入之一**: 据 State of Blocks 创始人 that1618guy 发布的数据看板，Robinhood Chain 于 12 月 21 日录得约 2980 万美元资金净流入，为过去三个月较大的单日净流入之一。其中，稳定币净流入约 2960 万美元，ETH 净流入约 14.8 万美元。该看板按每日流入链上的稳定币及 ETH 金额减去流出金额计算净流入。
+## 2. 今日全球核心情报速览 (2026.12.24 Live Briefing Snapshot)
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
