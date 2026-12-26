@@ -1,6 +1,6 @@
-# XIAOJIUCAI.PRO (小韭菜環球情報 · 全球财经与科技实时快讯站) - Full Directory
+# XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026-12-24
+> Last Synced: 2026.12.26
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -13,17 +13,11 @@
 ## 1. 环球情报实时新闻中枢 (Global Financial & Tech Newsroom)
 - **Editorial Principles**: 100% independent and neutral. Zero paid promotions, zero sensationalism, verified quantitative facts only.
 - **Coverage Pillars**: Global Macroeconomics (Fed/central banks/FX/commodities/equities), Frontier AI (chips/compute/models/capex), and Web3 (on-chain liquidity/ETFs/regulation).
-- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily video briefings across official media channels.
-- **Languages**: 简体中文, 繁體中文 (site & real-time news stream); daily briefing scripts also include 香港粵語 (zh-HK).
-- **Official Media Channels**: YouTube (`https://www.youtube.com/@%E5%B0%8F%E9%9F%AD%E8%8F%9C%E5%87%BA%E6%B5%B7%E8%A8%98`), X (`https://x.com/xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucai.pro`), Instagram (`https://www.instagram.com/xiaojiucaipro`), Threads (`https://www.threads.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Douyin (`https://www.douyin.com/user/MS4wLjABAAAAzWaHDHNhusD5x2VK77sBMqzY0vQY_a2FRDd40xiLP_A`), Xiaohongshu (`https://www.xiaohongshu.com/user/profile/6336815b000000001802d1c6`), Telegram (`https://t.me/xiaojiucaiclub`).
+- **Publishing Cadence**: 24/7 real-time news stream (`/rss.xml`) + daily 14:05 SGT (UTC+8) structured deep briefing (`/daily-digest.md`).
+- **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
+- **Official Media Channels**: YouTube (`https://www.youtube.com/@Xiaojiucaipro`), X (`https://x.com/xiaojiucainiuma`), Threads (`https://www.threads.net/@xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Binance Square (`https://app.binance.com/uni-qr/cpro/web3chami`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 最新实时快讯速览 (2026-12-24 Live Stream Snapshot)
-- **[web3] 以太坊回升突破1600美元**: 据 HTX 行情数据，以太坊回升突破 1600 美元，24 小时涨超 6%。
-- **[web3] 以太坊升破 1600 USDT**: 行情显示，以太坊升破 1600 USDT，现报 1601.40 USDT，日内涨幅为 4.92%。
-- **[macro] 油轮袭击引发反弹后石油回馈战争溢价**: 在油轮遇袭后，石油交易商本周将战争溢价重新投入原油，据报道沙特能源设施的袭击增加了中东供应的风险。到周三，在唐纳德·特朗普总统表示美国没有立即计划对伊朗采取新的军事行动后，卖家开始撤回部分货物。此次回调抹去了 WTI 和布伦特原油周二的涨幅，但 2 月份 WTI 本周仍小幅走高。美国原油库存意外增加和美元走强加剧了周三的抛售压力。
-- **[web3] Hyperliquid过去12个月收入达7.48亿美元，超过以太坊、Solana和BNB Chain三者收入总和**: Hyperliquid 成为 2026 年表现最突出的区块链之一。尽管加密市场整体低迷，Hyperliquid 过去 12 个月收入仍达到 7.48 亿美元，约为以太坊的 3.6 倍，甚至超过以太坊、Solana 和 BNB Chain 三者收入总和。 2026 年下半年，Hyperliquid 在链上永续合约及衍生品手续费市场的份额达到 54%，成为交易量
-- **[ai] Claude Code 的创建者 Boris Cherny 如何改变他使用自己的工具的工作方式**: Claude Code 的创建者 Boris Cherny 如何改变他使用自己的工具的工作方式
-- **[web3] 美OCC重新评估稳定币发行商运营资金要求，《GENIUS法案》将于2027年1月18日实施**: 美国货币监理署（OCC）正在重新评估《GENIUS 法案》下支付稳定币发行商的运营资金保障要求，考虑是否调整其资本与紧急流动性储备标准，以降低合规成本。相关监管框架预计将于 2027 年 1 月 18 日正式实施。 根据 OCC 于 2026 年 10 月公布的最终规则，获准发行支付稳定币的机构须额外持有相当于过去 12 个月运营支出的资金缓冲，且该资金必须
+## 2. 今日全球核心情报速览 (2026.12.26 Live Briefing Snapshot)
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
