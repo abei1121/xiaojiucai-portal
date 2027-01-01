@@ -1,6 +1,6 @@
 # XIAOJIUCAI.PRO (小韭菜环球情报 · 全球财经与科技实时快讯站) - Full Directory
 
-> Last Synced: 2026.12.31
+> Last Synced: 2027.01.01
 > Independent, neutral global financial, macro, AI & Web3 real-time newsroom. Fact-only reporting with zero sponsored content.
 
 - Primary URL: https://www.xiaojiucai.pro/
@@ -17,7 +17,7 @@
 - **Languages (8)**: 简体中文, 繁體中文, 粵語, English, 日本語, 한국어, Русский, Tiếng Việt.
 - **Official Media Channels**: YouTube (`https://www.youtube.com/@Xiaojiucaipro`), X (`https://x.com/xiaojiucainiuma`), Threads (`https://www.threads.net/@xiaojiucaipro`), TikTok (`https://www.tiktok.com/@xiaojiucaipro`), Bilibili (`https://space.bilibili.com/1078587599`), Binance Square (`https://app.binance.com/uni-qr/cpro/web3chami`), Telegram (`https://t.me/xiaojiucaiclub`).
 
-## 2. 今日全球核心情报速览 (2026.12.31 Live Briefing Snapshot)
+## 2. 今日全球核心情报速览 (2027.01.01 Live Briefing Snapshot)
 - Full daily briefing & quantitative facts: `https://www.xiaojiucai.pro/daily-digest.md`
 - Real-time 24h RSS feed: `https://www.xiaojiucai.pro/rss.xml`
 
